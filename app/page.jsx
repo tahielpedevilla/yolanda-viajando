@@ -87,6 +87,51 @@ const latestYTVideos = [
 	},
 ]
 
+const latestArticles = [
+	{
+		title: "Comienza tu estancia de estudios en España ya en donde puedas como estar",
+		label: "Visa de estudio",
+		img: "/blog-example.png",
+		href: "#",
+		date: "June 28, 2018",
+	},
+	{
+		title: "Comienza tu estancia de estudios en España ya en donde puedas como estar",
+		label: "Visa de estudio",
+		img: "/blog-example.png",
+		href: "#",
+		date: "June 28, 2018",
+	},
+	{
+		title: "Comienza tu estancia de estudios en España ya en donde puedas como estar",
+		label: "Visa de estudio",
+		img: "/blog-example.png",
+		href: "#",
+		date: "June 28, 2018",
+	},
+	{
+		title: "Comienza tu estancia de estudios en España ya en donde puedas como estar",
+		label: "Visa de estudio",
+		img: "/blog-example.png",
+		href: "#",
+		date: "June 28, 2018",
+	},
+	{
+		title: "Comienza tu estancia de estudios en España ya en donde puedas como estar",
+		label: "Visa de estudio",
+		img: "/blog-example.png",
+		href: "#",
+		date: "June 28, 2018",
+	},
+	{
+		title: "Comienza tu estancia de estudios en España ya en donde puedas como estar",
+		label: "Visa de estudio",
+		img: "/blog-example.png",
+		href: "#",
+		date: "June 28, 2018",
+	},
+]
+
 export default function Home() {
 	return (
 		<main>
@@ -178,13 +223,30 @@ export default function Home() {
 					</Button>
 				</div>
 			</section>
-			<section className="max-w-screen-xl gap-12 px-6 flex flex-col justify-center w-full mx-auto py-20">
+			<section className="max-w-screen-xl px-6 flex flex-col justify-center w-full mx-auto py-20">
 				<h2 className={`${recoleta.className} text-center lg:text-[40px] text-[#1E0E62]`}>
 					Lo último en YouTube
 				</h2>
 				<div className="mt-12 grid grid-cols-3 gap-6">
 					{latestYTVideos.map((video) => (
 						<YouTubeCard title={video.title} img={video.img} href={video.href} key={video.title} />
+					))}
+				</div>
+			</section>
+			<section className="max-w-screen-xl px-6 flex flex-col justify-center w-full mx-auto py-20">
+				<h2 className={`${recoleta.className} text-center lg:text-[40px] text-[#1E0E62]`}>
+					Lee más sobre vivir en España
+				</h2>
+				<div className="mt-12 grid grid-cols-3 gap-x-6 gap-y-12">
+					{latestArticles.map((article) => (
+						<BlogCard
+							title={article.title}
+							label={article.label}
+							img={article.img}
+							href={article.href}
+							date={article.date}
+							key={article.title}
+						/>
 					))}
 				</div>
 			</section>
@@ -239,18 +301,20 @@ function YouTubeCard({ title, img, href }) {
 
 function BlogCard({ title, label, img, href, date }) {
 	return (
-		<a target="_blank" href={href} className="flex flex-col">
+		<article className="flex flex-col">
 			<div className="relative">
-				<Image src={img} alt={title} width={662} height={397} className="rounded-[24px]" />
-				<div className="rounded-full bg-[#F5F3FF] text-xs">Visa de estudio</div>
+				<Image src={img} alt={title} width={325} height={268} className="rounded-[24px] w-full" />
+				<div className="rounded-full py-2 px-4 text-[#482BE7] font-medium bg-[#F5F3FF] text-xs absolute top-6 right-4">{label}</div>
 			</div>
-			<h3 className="text-[#1E0E62] text-2xl mt-4 line-clamp-2">{title}</h3>
-			<div className="flex items-center justify-between">
-				<Button variant="link" size="default" className="mt-14">
-					Ver más
-				</Button>
-				<span>June 28, 2018</span>
+			<h3 className="text-[#121416] text-2xl font-medium mt-4 line-clamp-2">{title}</h3>
+			<div className="flex items-center justify-between mt-4">
+				<Link href={href}>
+					<Button variant="link" size="default" className="text-[#482BE7] p-0 hover:text-[#482BE7]">
+						Ver más
+					</Button>
+				</Link>
+				<span>{date}</span>
 			</div>
-		</a>
+		</article>
 	)
 }
