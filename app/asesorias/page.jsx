@@ -1,8 +1,6 @@
-
 import Link from "next/link"
 import Button from "../components/button"
-import { getConsultances} from "../services/contenful"
-
+import { getConsultances } from "../services/contenful"
 
 const consultances = await getConsultances()
 
@@ -16,7 +14,7 @@ export default function Asesorias() {
 					<strong>viajar, estudiar y vivir en España.</strong>
 				</p>
 				<div className="flex items-center gap-8 mt-16">
-					{consultances.map(({fields:consultance}) => (
+					{consultances.map(({ fields: consultance }) => (
 						<AsesoriaCard
 							key={consultance.title}
 							name={consultance.title}
@@ -33,14 +31,7 @@ export default function Asesorias() {
 	)
 }
 
-function AsesoriaCard({ 
-	label,
-	price_starting_at,
-	price,
-	name,
-	description,
-	services,
-}) {
+function AsesoriaCard({ label, price_starting_at, price, name, description, services }) {
 	return (
 		<article className="border border-[#E5E7EB] rounded-[32px] p-8 flex flex-col items-center gap-8">
 			<p className="text-[#1E0E62] tracking-[2px] text-sm font-bold uppercase">{name}</p>

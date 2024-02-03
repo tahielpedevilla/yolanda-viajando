@@ -23,7 +23,9 @@ export default function Navbar() {
 						</li>
 					</ul>
 				</nav>
-				<Button size="default" variant="outline">Escríbeme</Button>
+				<Button size="default" variant="outline">
+					Escríbeme
+				</Button>
 				<MenuMobile />
 			</div>
 		</header>
