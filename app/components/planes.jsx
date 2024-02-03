@@ -1,0 +1,131 @@
+import Link from "next/link"
+import Button from "./button"
+
+export default function Planes() {
+	return (
+		<div className="flex justify-center gap-8 mt-16">
+			<article className="border flex-1 h-fit border-[#E5E7EB] rounded-[32px] p-8 flex flex-col gap-8 text-left hover:shadow-xl transition-shadow duration-300 ease-in-out">
+				<span className="text-[#27B3A3] bg-[#EFFFFD] py-2 px-3 rounded-full w-fit">
+					Por si ya comenzaste
+				</span>
+				<div className="flex items-start">
+					<span className="text-sm text-[#1E0E62] mt-0.5">
+						Desde <span className="text-lg">$</span>
+					</span>
+					<span className="text-[58px] font-bold leading-none tracking-tighter text-[#1E0E62]">
+						35
+					</span>
+					<span className="text-xs font-bold text-[#C8C9D0] self-end mb-1.5">/pago único</span>
+				</div>
+				<div className="rounded-3xl bg-[#F9F9F9] p-6 flex flex-col items-start">
+					<p className="text-[#1E0E62] text-[20px] font-bold">Asesoría básica</p>
+					<p className="text-sm text-[#454F5F]">Ideal si ya tienes parte de tu proceso iniciado.</p>
+				</div>
+				<ul className="px-6 space-y-4">
+					<li className="flex items-center">
+						<CheckIcon /> Asesoría personalizada de 30 minutos.
+					</li>
+					<li className="flex items-center">
+						<CheckIcon /> Analizo tu caso y trabajamos desde el punto en que estés.
+					</li>
+				</ul>
+				<Link href="#">
+					<Button className="flex items-center flex-row w-full" size="large" variant="primary">
+						Solicitar
+					</Button>
+				</Link>
+			</article>
+			<article className="border flex-1 h-fit border-[#E5E7EB] rounded-[32px] p-8 flex flex-col gap-8 text-left hover:shadow-xl transition-shadow duration-300 ease-in-out">
+				<span className="text-[#E93A7D] bg-[#FFF0F6] py-2 px-3 rounded-full w-fit">
+					Más Popular
+				</span>
+				<div className="flex items-start">
+					<span className="text-sm text-[#1E0E62] mt-0.5">
+						<span className="text-lg">$</span>
+					</span>
+					<span className="text-[58px] font-bold leading-none tracking-tighter text-[#1E0E62]">
+						55
+					</span>
+					<span className="text-xs font-bold text-[#C8C9D0] self-end mb-1.5">/pago único</span>
+				</div>
+				<div className="rounded-3xl bg-[#F9F9F9] p-6 flex flex-col items-start">
+					<p className="text-[#1E0E62] text-[20px] font-bold">Asesoría express</p>
+					<p className="text-sm text-[#454F5F]">
+						Perfecta para resolver dudas o trámites concretos.
+					</p>
+				</div>
+				<ul className="px-6 space-y-4">
+					<li className="flex items-center">
+						<CheckIcon /> Asesoría personalizada de 60 minutos.
+					</li>
+					<li className="flex items-center">
+						<CheckIcon /> Resuelvo todas las dudas concretas.
+					</li>
+					<li className="flex items-center">
+						<CheckIcon /> Brindo información necesaria ese mismo día.
+					</li>
+				</ul>
+				<Link href="#">
+					<Button className="flex items-center flex-row w-full" size="large" variant="primary">
+						Solicitar
+					</Button>
+				</Link>
+			</article>
+			<article className="border flex-1 h-fit border-[#E5E7EB] rounded-[32px] p-8 flex flex-col gap-8 text-left hover:shadow-xl transition-shadow duration-300 ease-in-out">
+				<span className="text-[#F4A952] bg-[#FFF8EF] py-2 px-3 rounded-full w-fit">
+					Comenzar de cero
+				</span>
+				<div className="flex items-start">
+					<span className="text-sm text-[#1E0E62] mt-0.5">
+						<span className="text-lg">$</span>
+					</span>
+					<span className="text-[58px] font-bold leading-none tracking-tighter text-[#1E0E62]">
+						285
+					</span>
+					<span className="text-xs font-bold text-[#C8C9D0] self-end mb-1.5">/pago único</span>
+				</div>
+				<div className="rounded-3xl bg-[#F9F9F9] p-6 flex flex-col items-start">
+					<p className="text-[#1E0E62] text-[20px] font-bold">Asesoría completa</p>
+					<p>Estás decidido a comenzar de cero y no quieres cometer ningún error.</p>
+				</div>
+				<ul className="px-6 space-y-4">
+					<li className="flex items-center">
+						<CheckIcon /> Asesoría personalizada semanalmente.
+					</li>
+					<li className="flex items-center">
+						<CheckIcon /> Resuelvo todas las dudas en el proceso.
+					</li>
+					<li className="flex items-center">
+						<CheckIcon /> Te brindo información complementaria vía WhatsApp.
+					</li>
+					<li className="flex items-center">
+						<CheckIcon /> El proceso termina cuando recibas tu Visa.
+					</li>
+				</ul>
+				<Link href="#">
+					<Button className="flex items-center flex-row w-full" size="large" variant="primary">
+						Solicitar
+					</Button>
+				</Link>
+			</article>
+		</div>
+	)
+}
+
+function CheckIcon() {
+	return (
+		<svg
+			className="inline mr-3 shrink-0"
+			xmlns="http://www.w3.org/2000/svg"
+			width="16"
+			height="16"
+			viewBox="0 0 16 16"
+			fill="none"
+		>
+			<path
+				d="M7.99967 1.33301C4.31967 1.33301 1.33301 4.31967 1.33301 7.99967C1.33301 11.6797 4.31967 14.6663 7.99967 14.6663C11.6797 14.6663 14.6663 11.6797 14.6663 7.99967C14.6663 4.31967 11.6797 1.33301 7.99967 1.33301ZM6.19301 10.8597L3.79967 8.46634C3.53967 8.20634 3.53967 7.78634 3.79967 7.52634C4.05967 7.26634 4.47967 7.26634 4.73967 7.52634L6.66634 9.44634L11.253 4.85967C11.513 4.59967 11.933 4.59967 12.193 4.85967C12.453 5.11967 12.453 5.53967 12.193 5.79967L7.13301 10.8597C6.87967 11.1197 6.45301 11.1197 6.19301 10.8597Z"
+				fill="#25DAC5"
+			/>
+		</svg>
+	)
+}

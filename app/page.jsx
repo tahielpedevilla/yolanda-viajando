@@ -1,10 +1,13 @@
 import localFont from "next/font/local"
 import Image from "next/image"
-import Link from "next/link"
 import Button from "./components/button"
 import { CalendarIcon, HeadphonesIcon, MsgIcon } from "./components/icons"
+import BlogCard from "./components/blogCard"
+import YouTubeCard from "./components/youtubeCard"
+import TestimonialCard from "./components/testimonialCard"
+import AsesoriaCard from "./components/asesoriaCard"
 
-const recoleta = localFont({ src: "./recoleta-bold.ttf" })
+export const recoleta = localFont({ src: "./recoleta-bold.ttf" })
 
 const asesorias = [
 	{
@@ -191,7 +194,7 @@ export default function Home() {
 			<section className="bg-[#1E0E62]">
 				<div className="max-w-screen-xl px-6 flex flex-col w-full mx-auto py-20 items-center">
 					<h2 className={`${recoleta.className} text-center lg:text-[40px] text-[#ffffff]`}>
-						Emigra tranquilo, yo te asesoro
+						¿Qué dicen de mis asesorías?
 					</h2>
 					<svg
 						xmlns="http://www.w3.org/2000/svg"
@@ -251,70 +254,5 @@ export default function Home() {
 				</div>
 			</section>
 		</main>
-	)
-}
-
-function AsesoriaCard({ name, description, icon }) {
-	return (
-		<article className="border border-[#E5E7EB] rounded-[32px] p-8 flex flex-col items-center gap-8">
-			<p className="text-[#1E0E62] tracking-[2px] text-sm font-bold uppercase">{name}</p>
-			<div className="flex items-center">{icon}</div>
-			<p className="text-[#1E0E62] text-2xl">{description}</p>
-			<Link href="#">
-				<Button withArrow className="flex items-center flex-row" size="default" variant="outline">
-					Ver más
-				</Button>
-			</Link>
-		</article>
-	)
-}
-
-function TestimonialCard({ name, description, country, avatarImg }) {
-	return (
-		<article className="border border-[#E5E7EB4D] rounded-[24px] p-6 flex flex-col gap-6">
-			<p className="text-white tracking-[-0.32px]">“{description}”</p>
-			<div className="flex gap-3">
-				<Image
-					src={avatarImg}
-					alt={name + description}
-					width={44}
-					height={44}
-					className="rounded-full"
-				/>
-				<div>
-					<p className="text-[#FFFFFF99]">{name}</p>
-					<p className="text-[#FFFFFF66] text-sm">{country}</p>
-				</div>
-			</div>
-		</article>
-	)
-}
-
-function YouTubeCard({ title, img, href }) {
-	return (
-		<a target="_blank" href={href} className="flex flex-col">
-			<Image src={img} alt={title} width={662} height={397} className="rounded-[24px]" />
-			<p className="text-[#1E0E62] mt-4 line-clamp-1">{title}</p>
-		</a>
-	)
-}
-
-function BlogCard({ title, label, img, href, date }) {
-	return (
-		<article className="flex flex-col">
-			<div className="relative">
-				<Image src={img} alt={title} width={325} height={268} className="rounded-[24px] w-full" />
-				<div className="rounded-full py-2 px-4 text-[#482BE7] font-medium bg-[#F5F3FF] text-xs absolute top-6 right-4">{label}</div>
-			</div>
-			<h3 className="text-[#121416] text-2xl font-medium mt-4 line-clamp-2">{title}</h3>
-			<div className="flex items-center justify-between mt-4">
-				<Link href={href}>
-					<Button variant="link" size="default" className="text-[#482BE7] p-0 hover:text-[#482BE7]">
-						Ver más
-					</Button>
-				</Link>
-				<span>{date}</span>
-			</div>
-		</article>
 	)
 }
