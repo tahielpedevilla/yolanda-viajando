@@ -2,30 +2,19 @@ import localFont from "next/font/local"
 import Image from "next/image"
 import Button from "./components/button"
 import { CalendarIcon, HeadphonesIcon, MsgIcon } from "./components/icons"
+
 import BlogCard from "./components/blogCard"
 import YouTubeCard from "./components/youtubeCard"
 import TestimonialCard from "./components/testimonialCard"
 import AsesoriaCard from "./components/asesoriaCard"
 
+import { getConsultancesBasicInfo, getLatestArticles } from "./services/contenful"
+
 export const recoleta = localFont({ src: "./recoleta-bold.ttf" })
 
-const asesorias = [
-	{
-		name: "Asesoría Básica",
-		icon: <MsgIcon />,
-		description: "Ideal si ya tienes tu proceso iniciado",
-	},
-	{
-		name: "Asesoría Express",
-		icon: <HeadphonesIcon />,
-		description: "Perfecto para resolver dudas concretas",
-	},
-	{
-		name: "Asesoría Completa",
-		icon: <CalendarIcon />,
-		description: "Estás decidido a comenzar de cero",
-	},
-]
+const consultances = await getConsultancesBasicInfo()
+
+const latestArticles = await getLatestArticles(6)
 
 const testimonials = [
 	{
@@ -90,51 +79,6 @@ const latestYTVideos = [
 	},
 ]
 
-const latestArticles = [
-	{
-		title: "Comienza tu estancia de estudios en España ya en donde puedas como estar",
-		label: "Visa de estudio",
-		img: "/blog-example.png",
-		href: "#",
-		date: "June 28, 2018",
-	},
-	{
-		title: "Comienza tu estancia de estudios en España ya en donde puedas como estar",
-		label: "Visa de estudio",
-		img: "/blog-example.png",
-		href: "#",
-		date: "June 28, 2018",
-	},
-	{
-		title: "Comienza tu estancia de estudios en España ya en donde puedas como estar",
-		label: "Visa de estudio",
-		img: "/blog-example.png",
-		href: "#",
-		date: "June 28, 2018",
-	},
-	{
-		title: "Comienza tu estancia de estudios en España ya en donde puedas como estar",
-		label: "Visa de estudio",
-		img: "/blog-example.png",
-		href: "#",
-		date: "June 28, 2018",
-	},
-	{
-		title: "Comienza tu estancia de estudios en España ya en donde puedas como estar",
-		label: "Visa de estudio",
-		img: "/blog-example.png",
-		href: "#",
-		date: "June 28, 2018",
-	},
-	{
-		title: "Comienza tu estancia de estudios en España ya en donde puedas como estar",
-		label: "Visa de estudio",
-		img: "/blog-example.png",
-		href: "#",
-		date: "June 28, 2018",
-	},
-]
-
 export default function Home() {
 	return (
 		<main>
@@ -181,12 +125,12 @@ export default function Home() {
 					<strong>viajar, estudiar y vivir en España.</strong>
 				</p>
 				<div className="flex items-center gap-8 mt-16">
-					{asesorias.map((asesoria) => (
+					{consultances.map(({ fields: consultance }) => (
 						<AsesoriaCard
-							key={asesoria.name}
-							name={asesoria.name}
-							description={asesoria.description}
-							icon={asesoria.icon}
+							key={consultance.title}
+							name={consultance.title}
+							description={consultance.description}
+							iconAlias={consultance.iconAlias}
 						/>
 					))}
 				</div>
@@ -241,12 +185,12 @@ export default function Home() {
 					Lee más sobre vivir en España
 				</h2>
 				<div className="mt-12 grid grid-cols-3 gap-x-6 gap-y-12">
-					{latestArticles.map((article) => (
+					{latestArticles.map(({ fields: article }) => (
 						<BlogCard
 							title={article.title}
-							label={article.label}
-							img={article.img}
-							href={article.href}
+							label={article.tags[0]}
+							img={`https:${article.thumbnail.fields.file.url}`}
+							href={`/blog/${article.url}`}
 							date={article.date}
 							key={article.title}
 						/>
@@ -254,5 +198,74 @@ export default function Home() {
 				</div>
 			</section>
 		</main>
+	)
+}
+
+function AsesoriaCard({ name, description, iconAlias }) {
+	const icons = { calendar: <CalendarIcon />, headphones: <HeadphonesIcon />, msg: <MsgIcon /> }
+
+	return (
+		<article className="border border-[#E5E7EB] rounded-[32px] p-8 flex flex-col items-center gap-8">
+			<p className="text-[#1E0E62] tracking-[2px] text-sm font-bold uppercase">{name}</p>
+			<div className="flex items-center">{icons[iconAlias]}</div>
+			<p className="text-[#1E0E62] text-2xl">{description}</p>
+			<Link href="/asesorias">
+				<Button withArrow className="flex items-center flex-row" size="default" variant="outline">
+					Ver más
+				</Button>
+			</Link>
+		</article>
+	)
+}
+
+function TestimonialCard({ name, description, country, avatarImg }) {
+	return (
+		<article className="border border-[#E5E7EB4D] rounded-[24px] p-6 flex flex-col gap-6">
+			<p className="text-white tracking-[-0.32px]">“{description}”</p>
+			<div className="flex gap-3">
+				<Image
+					src={avatarImg}
+					alt={name + description}
+					width={44}
+					height={44}
+					className="rounded-full"
+				/>
+				<div>
+					<p className="text-[#FFFFFF99]">{name}</p>
+					<p className="text-[#FFFFFF66] text-sm">{country}</p>
+				</div>
+			</div>
+		</article>
+	)
+}
+
+function YouTubeCard({ title, img, href }) {
+	return (
+		<a target="_blank" href={href} className="flex flex-col">
+			<Image src={img} alt={title} width={662} height={397} className="rounded-[24px]" />
+			<p className="text-[#1E0E62] mt-4 line-clamp-1">{title}</p>
+		</a>
+	)
+}
+
+function BlogCard({ title, label, img, href, date }) {
+	return (
+		<article className="flex flex-col">
+			<div className="relative">
+				<Image src={img} alt={title} width={325} height={268} className="rounded-[24px] w-full" />
+				<div className="rounded-full py-2 px-4 text-[#482BE7] font-medium bg-[#F5F3FF] text-xs absolute top-6 right-4">
+					{label}
+				</div>
+			</div>
+			<h3 className="text-[#121416] text-2xl font-medium mt-4 line-clamp-2">{title}</h3>
+			<div className="flex items-center justify-between mt-4">
+				<Link href={href}>
+					<Button variant="link" size="default" className="text-[#482BE7] p-0 hover:text-[#482BE7]">
+						Ver más
+					</Button>
+				</Link>
+				<span>{date}</span>
+			</div>
+		</article>
 	)
 }
