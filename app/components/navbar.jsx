@@ -5,21 +5,23 @@ import Button from "./button"
 
 export default function Navbar() {
 	return (
-		<header className="border-b border-b-[#EDECF4] bg-[#FBFBFB]">
-			<div className="py-8 max-w-screen-xl px-6 flex items-center justify-between w-full mx-auto">
+		<header
+			className={`border-b backdrop-filter backdrop-blur-md transition-all duration-300 bg-[#fbfbfbc6] border-b-[#EDECF4] py-4 sticky top-0 left-0 right-0 z-[9999]`}
+		>
+			<div className="max-w-screen-xl px-6 flex items-center justify-between w-full mx-auto">
 				<Link href="/">
 					<Image src="/logo.svg" alt="logo" width={130} height={40} />
 				</Link>
 				<nav>
 					<ul className="flex items-center gap-10 text-[#1E0E62]">
 						<li>
-							<Link href="/sobre-mi">Sobre Mí</Link>
+							<Link href="/sobre-mi" className="px-6 py-3 rounded-full transition-all hover:bg-[#F5F3FF]">Sobre Mí</Link>
 						</li>
 						<li>
-							<Link href="/asesorias">Asesorías</Link>
+							<Link href="/asesorias" className="px-6 py-3 rounded-full transition-all hover:bg-[#F5F3FF]">Asesorías</Link>
 						</li>
 						<li>
-							<Link href="/blog">Blog</Link>
+							<Link href="/blog" className="px-6 py-3 rounded-full transition-all hover:bg-[#F5F3FF]">Blog</Link>
 						</li>
 					</ul>
 				</nav>

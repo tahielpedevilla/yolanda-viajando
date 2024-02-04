@@ -16,6 +16,7 @@ const variants = cva(
 		"rounded-full",
 		"outline-none",
 		"focus:scale-[0.98]",
+		"transition-all",
 	],
 	{
 		variants: {
@@ -24,12 +25,23 @@ const variants = cva(
 					"bg-[#482BE7]",
 					"text-white",
 					"shadow",
-					"hover:shadow-md",
+					"hover:bg-[#1E0E62]",
 					"disabled:bg-[#482BE7]/50",
 					"disabled:shadow",
 					"ring-offset-2",
 					"focus-visible:ring-2",
 					"ring-[#482BE7]/70",
+				],
+				secondary: [
+					"bg-[#F4A952]",
+					"text-[#1E0E62]",
+					"shadow",
+					"hover:shadow-md",
+					"disabled:bg-[#482BE7]/50",
+					"disabled:shadow",
+					"ring-offset-2",
+					"focus-visible:ring-2",
+					"ring-inherit",
 				],
 				outline: [
 					"bg-transparent",
@@ -57,7 +69,7 @@ const variants = cva(
 			size: {
 				small: ["text-sm", "py-1", "px-4"],
 				default: ["text-base", "py-2", "px-8"],
-				large: ["text-lg", "py-3", "px-12"],
+				large: ["text-lg", "py-4", "px-8"],
 			},
 		},
 		defaultVariants: {

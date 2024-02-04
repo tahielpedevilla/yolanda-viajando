@@ -5,7 +5,7 @@ import Button from "./button"
 
 export default function Footer() {
 	return (
-		<footer className="bg-[#FBFBFB]">
+		<footer className="bg-[#FFFFFF] border-t border-t-[#EDECF4]">
 			<div className="pt-10 pb-20 max-w-screen-xl px-6 flex items-center justify-between w-full mx-auto">
 				<div className="flex flex-col">
 					<Link href="/">
