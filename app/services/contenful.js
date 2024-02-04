@@ -1,44 +1,46 @@
-import cfclient from "@/contenfull_config"
+import cfclient from "@/contentful_config"
 
 export async function getConsultancesBasicInfo() {
-	const {items} = await cfclient.getEntries({
-		content_type: 'consultancies',
-		select: 'fields.description,fields.title,fields.iconAlias,fields.order',
+	const { items } = await cfclient.getEntries({
+		content_type: "consultancies",
+		select: "fields.description,fields.title,fields.iconAlias,fields.order",
 		order: "fields.order",
-		limit: 3
-	  })
- 
+		limit: 3,
+	})
+
 	return items
 }
 
 export async function getConsultances() {
-	const {items} = await cfclient.getEntries({
-		content_type: 'consultancies',
-        select: "fields",
+	const { items } = await cfclient.getEntries({
+		content_type: "consultancies",
+		select: "fields",
 		order: "fields.order",
-		limit: 3
-	  })
- 
+		limit: 3,
+	})
+
 	return items
 }
 
 export async function getLatestArticles(limit) {
-	const {items} = await cfclient.getEntries({
-		content_type: 'blog',
-		select: 'fields.title,fields.tags,fields.date,fields.thumbnail,fields.url',
+	const { items } = await cfclient.getEntries({
+		content_type: "blog",
+		select: "fields.title,fields.tags,fields.date,fields.thumbnail,fields.url",
 		order: "fields.date",
-		limit
-	  })
+		limit,
+	})
 
 	return items
 }
 
 export async function getBlogArticle(url) {
-	const {items: [blogArticle]} = await cfclient.getEntries({
-		content_type: 'blog',
-        ['fields.url']: url,
-        select: 'fields'
-	  })
+	const {
+		items: [blogArticle],
+	} = await cfclient.getEntries({
+		content_type: "blog",
+		["fields.url"]: url,
+		select: "fields",
+	})
 
 	return blogArticle
 }

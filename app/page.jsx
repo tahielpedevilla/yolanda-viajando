@@ -1,11 +1,16 @@
 import localFont from "next/font/local"
 import Image from "next/image"
-import Link from "next/link"
 import Button from "./components/button"
 import { CalendarIcon, HeadphonesIcon, MsgIcon } from "./components/icons"
+
+import BlogCard from "./components/blogCard"
+import YouTubeCard from "./components/youtubeCard"
+import TestimonialCard from "./components/testimonialCard"
+import AsesoriaCard from "./components/asesoriaCard"
+
 import { getConsultancesBasicInfo, getLatestArticles } from "./services/contenful"
 
-const recoleta = localFont({ src: "./recoleta-bold.ttf" })
+export const recoleta = localFont({ src: "./recoleta-bold.ttf" })
 
 const consultances = await getConsultancesBasicInfo()
 
@@ -120,7 +125,7 @@ export default function Home() {
 					<strong>viajar, estudiar y vivir en España.</strong>
 				</p>
 				<div className="flex items-center gap-8 mt-16">
-					{consultances.map(({fields:consultance}) => (
+					{consultances.map(({ fields: consultance }) => (
 						<AsesoriaCard
 							key={consultance.title}
 							name={consultance.title}
@@ -133,7 +138,7 @@ export default function Home() {
 			<section className="bg-[#1E0E62]">
 				<div className="max-w-screen-xl px-6 flex flex-col w-full mx-auto py-20 items-center">
 					<h2 className={`${recoleta.className} text-center lg:text-[40px] text-[#ffffff]`}>
-						Emigra tranquilo, yo te asesoro
+						¿Qué dicen de mis asesorías?
 					</h2>
 					<svg
 						xmlns="http://www.w3.org/2000/svg"
@@ -180,7 +185,7 @@ export default function Home() {
 					Lee más sobre vivir en España
 				</h2>
 				<div className="mt-12 grid grid-cols-3 gap-x-6 gap-y-12">
-					{latestArticles.map(({fields: article}) => (
+					{latestArticles.map(({ fields: article }) => (
 						<BlogCard
 							title={article.title}
 							label={article.tags[0]}
@@ -197,7 +202,7 @@ export default function Home() {
 }
 
 function AsesoriaCard({ name, description, iconAlias }) {
-	const icons = {calendar:<CalendarIcon/>, headphones: <HeadphonesIcon/>, msg:<MsgIcon/>}
+	const icons = { calendar: <CalendarIcon />, headphones: <HeadphonesIcon />, msg: <MsgIcon /> }
 
 	return (
 		<article className="border border-[#E5E7EB] rounded-[32px] p-8 flex flex-col items-center gap-8">
@@ -248,7 +253,9 @@ function BlogCard({ title, label, img, href, date }) {
 		<article className="flex flex-col">
 			<div className="relative">
 				<Image src={img} alt={title} width={325} height={268} className="rounded-[24px] w-full" />
-				<div className="rounded-full py-2 px-4 text-[#482BE7] font-medium bg-[#F5F3FF] text-xs absolute top-6 right-4">{label}</div>
+				<div className="rounded-full py-2 px-4 text-[#482BE7] font-medium bg-[#F5F3FF] text-xs absolute top-6 right-4">
+					{label}
+				</div>
 			</div>
 			<h3 className="text-[#121416] text-2xl font-medium mt-4 line-clamp-2">{title}</h3>
 			<div className="flex items-center justify-between mt-4">
