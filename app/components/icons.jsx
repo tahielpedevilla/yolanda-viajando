@@ -9,8 +9,8 @@ export const WhatsAppIcon = (props) => {
 			fill="none"
 		>
 			<path
-				fill-rule="evenodd"
-				clip-rule="evenodd"
+				fillRule="evenodd"
+				clipRule="evenodd"
 				d="M16.0913 4.46077C14.4758 2.84324 12.3273 1.95199 10.038 1.95117C5.32077 1.95117 1.48165 5.78985 1.48001 10.5083C1.47919 12.0166 1.87353 13.4889 2.62239 14.7864L1.4082 19.2213L5.9449 18.0313C7.19478 18.7133 8.60223 19.0723 10.0343 19.0728H10.038C14.7544 19.0728 18.594 15.2337 18.5956 10.5152C18.5964 8.22848 17.7072 6.07872 16.0913 4.46118V4.46077ZM10.038 17.6276H10.0351C8.75897 17.6272 7.50706 17.2841 6.41475 16.6362L6.15499 16.4819L3.46277 17.1881L4.18127 14.5632L4.01221 14.294C3.30027 13.1615 2.92399 11.8525 2.92481 10.5087C2.92645 6.58712 6.11724 3.39637 10.0409 3.39637C11.9407 3.39719 13.7266 4.13784 15.0696 5.4825C16.4126 6.82676 17.1516 8.61419 17.1508 10.5144C17.1492 14.4364 13.9584 17.6272 10.038 17.6272V17.6276ZM13.9395 12.3006C13.7257 12.1935 12.6745 11.6765 12.4783 11.6051C12.2822 11.5337 12.1398 11.498 11.9974 11.7122C11.855 11.9264 11.4451 12.4081 11.3203 12.5505C11.1956 12.6933 11.0708 12.711 10.857 12.6038C10.6433 12.4967 9.95431 12.2711 9.13734 11.5427C8.50174 10.9756 8.07248 10.2756 7.94778 10.0614C7.82302 9.84723 7.93465 9.7315 8.0413 9.62522C8.13731 9.52921 8.2551 9.37534 8.36218 9.25059C8.46932 9.12584 8.5046 9.03642 8.57598 8.894C8.6474 8.75121 8.61169 8.6265 8.55836 8.51937C8.50498 8.41228 8.07745 7.35976 7.89893 6.93179C7.72534 6.5149 7.54893 6.57153 7.41802 6.56456C7.29327 6.5584 7.1509 6.55717 7.0081 6.55717C6.8653 6.55717 6.63385 6.61051 6.43772 6.82471C6.24159 7.03888 5.68926 7.55631 5.68926 8.60841C5.68926 9.66051 6.45538 10.6778 6.56247 10.8205C6.66956 10.9633 8.07043 13.1229 10.2153 14.0495C10.7254 14.2698 11.1238 14.4015 11.4344 14.5C11.9465 14.6629 12.4126 14.6399 12.7811 14.5849C13.1919 14.5234 14.0462 14.0675 14.2243 13.5681C14.4024 13.0687 14.4024 12.6403 14.349 12.5513C14.2957 12.4623 14.1529 12.4085 13.9391 12.3014L13.9395 12.3006Z"
 				fill="currentColor"
 			/>
@@ -88,9 +88,9 @@ export const InstagramIcon = (props) => {
 					width="37.2392"
 					height="31.6171"
 					filterUnits="userSpaceOnUse"
-					color-interpolation-filters="sRGB"
+					colorInterpolationFilters="sRGB"
 				>
-					<feFlood flood-opacity="0" result="BackgroundImageFix" />
+					<feFlood floodOpacity="0" result="BackgroundImageFix" />
 					<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape" />
 					<feGaussianBlur stdDeviation="3.97752" result="effect1_foregroundBlur_686_615" />
 				</filter>
@@ -101,9 +101,9 @@ export const InstagramIcon = (props) => {
 					width="39.7752"
 					height="39.7752"
 					filterUnits="userSpaceOnUse"
-					color-interpolation-filters="sRGB"
+					colorInterpolationFilters="sRGB"
 				>
-					<feFlood flood-opacity="0" result="BackgroundImageFix" />
+					<feFlood floodOpacity="0" result="BackgroundImageFix" />
 					<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape" />
 					<feGaussianBlur stdDeviation="4.82124" result="effect1_foregroundBlur_686_615" />
 				</filter>
@@ -114,9 +114,9 @@ export const InstagramIcon = (props) => {
 					width="26.9993"
 					height="26.9993"
 					filterUnits="userSpaceOnUse"
-					color-interpolation-filters="sRGB"
+					colorInterpolationFilters="sRGB"
 				>
-					<feFlood flood-opacity="0" result="BackgroundImageFix" />
+					<feFlood floodOpacity="0" result="BackgroundImageFix" />
 					<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape" />
 					<feGaussianBlur stdDeviation="3.85699" result="effect1_foregroundBlur_686_615" />
 				</filter>
