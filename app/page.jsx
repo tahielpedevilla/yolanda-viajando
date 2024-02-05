@@ -1,19 +1,16 @@
 import localFont from "next/font/local"
 import Image from "next/image"
-import Button from "./components/button"
+import { getConsultancesBasicInfo, getLatestArticles } from "./services/contentful"
 import { CalendarIcon, HeadphonesIcon, MsgIcon } from "./components/icons"
-
+import Button from "./components/button"
 import BlogCard from "./components/blogCard"
 import YouTubeCard from "./components/youtubeCard"
 import TestimonialCard from "./components/testimonialCard"
 import AsesoriaCard from "./components/asesoriaCard"
 
-import { getConsultancesBasicInfo, getLatestArticles } from "./services/contenful"
-
 export const recoleta = localFont({ src: "./recoleta-bold.ttf" })
 
 const consultances = await getConsultancesBasicInfo()
-
 const latestArticles = await getLatestArticles(6)
 
 const testimonials = [
@@ -21,43 +18,37 @@ const testimonials = [
 		name: "Iva Ryan",
 		description:
 			"Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, illo cupiditate! Debitis, sunt provident!",
-		country: "Colombia",
-		avatarImg: "/avatar.png",
+		country: "🇨🇴 Colombia",
 	},
 	{
 		name: "Iva Ryan",
 		description:
 			"Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, illo cupiditate! Debitis, sunt provident!",
-		country: "Colombia",
-		avatarImg: "/avatar.png",
+		country: "🇨🇴 Colombia",
 	},
 	{
 		name: "Iva Ryan",
 		description:
 			"Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, illo cupiditate! Debitis, sunt provident!",
-		country: "Colombia",
-		avatarImg: "/avatar.png",
+		country: "🇨🇴 Colombia",
 	},
 	{
 		name: "Iva Ryan",
 		description:
 			"Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, illo cupiditate! Debitis, sunt provident!",
-		country: "Colombia",
-		avatarImg: "/avatar.png",
+		country: "🇨🇴 Colombia",
 	},
 	{
 		name: "Iva Ryan",
 		description:
 			"Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, illo cupiditate! Debitis, sunt provident!",
-		country: "Colombia",
-		avatarImg: "/avatar.png",
+		country: "🇨🇴 Colombia",
 	},
 	{
 		name: "Iva Ryan",
 		description:
 			"Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, illo cupiditate! Debitis, sunt provident!",
-		country: "Colombia",
-		avatarImg: "/avatar.png",
+		country: "🇨🇴 Colombia",
 	},
 ]
 
@@ -124,7 +115,7 @@ export default function Home() {
 					estudios, estoy para brindarte asesoría sobre{" "}
 					<strong>viajar, estudiar y vivir en España.</strong>
 				</p>
-				<div className="flex items-center gap-8 mt-16">
+				<div className="grid grid-cols-3 gap-8 mt-16">
 					{consultances.map(({ fields: consultance }) => (
 						<AsesoriaCard
 							key={consultance.title}

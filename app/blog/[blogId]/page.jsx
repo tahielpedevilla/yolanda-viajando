@@ -1,4 +1,4 @@
-import { getBlogArticle, getLatestArticles } from "../../services/contenful"
+import { getBlogArticle, getLatestArticles } from "../../services/contentful"
 
 const latestArticles = await getLatestArticles(3)
 

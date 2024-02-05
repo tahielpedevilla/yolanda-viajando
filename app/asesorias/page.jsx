@@ -1,10 +1,8 @@
 import Image from "next/image"
-import Link from "next/link"
-import Button from "../components/button"
 import { recoleta } from "../page"
+import { getConsultances } from "../services/contentful"
+import Button from "../components/button"
 import Planes from "../components/planes"
-import { getConsultances } from "../services/contenful"
-import AsesoriaCard from "../components/asesoriaCard"
 
 const consultances = await getConsultances()
 
@@ -79,9 +77,9 @@ export default function Asesorias() {
 									<path
 										d="M27.5547 9.77887L34.2211 3.33464C35.0757 2.48009 36.2347 2 37.4432 2C38.6518 2 39.8108 2.48009 40.6654 3.33464C41.5199 4.1892 42 5.34823 42 6.55676C42 7.76528 41.5199 8.92431 40.6654 9.77887L34.2211 16.4453L39.7765 33.1114L34.2211 38.7779L26.4436 24.2228L19.7772 30.8893V37.5557L15.3329 42L11.9997 32.0003L2 28.6671L6.44429 24.2228H13.1107L19.7772 17.5564L5.33322 9.77887L10.8886 4.2235L27.5547 9.77887Z"
 										stroke="#90FFF2"
-										stroke-width="3"
-										stroke-linecap="round"
-										stroke-linejoin="round"
+										strokeWidth="3"
+										strokeLinecap="round"
+										strokeLinejoin="round"
 									/>
 								</svg>
 								<span className="text-[28px] text-[#1E0E62]">Viajar a España</span>
@@ -98,9 +96,9 @@ export default function Asesorias() {
 										<path
 											d="M1 5L4.97059 8.5L13 1.5"
 											stroke="#90FFF2"
-											stroke-width="2"
-											stroke-linecap="round"
-											stroke-linejoin="round"
+											strokeWidth="2"
+											strokeLinecap="round"
+											strokeLinejoin="round"
 										/>
 									</svg>
 									Resolución de dudas
@@ -116,9 +114,9 @@ export default function Asesorias() {
 										<path
 											d="M1 5L4.97059 8.5L13 1.5"
 											stroke="#90FFF2"
-											stroke-width="2"
-											stroke-linecap="round"
-											stroke-linejoin="round"
+											strokeWidth="2"
+											strokeLinecap="round"
+											strokeLinejoin="round"
 										/>
 									</svg>
 									Preguntas ilimitadas
@@ -134,9 +132,9 @@ export default function Asesorias() {
 										<path
 											d="M1 5L4.97059 8.5L13 1.5"
 											stroke="#90FFF2"
-											stroke-width="2"
-											stroke-linecap="round"
-											stroke-linejoin="round"
+											strokeWidth="2"
+											strokeLinecap="round"
+											strokeLinejoin="round"
 										/>
 									</svg>
 									Homologación
@@ -158,9 +156,9 @@ export default function Asesorias() {
 									<path
 										d="M22 33.7842C18.9596 32.0288 15.5107 31.1047 12 31.1047C8.48927 31.1047 5.04038 32.0288 2 33.7842V4.89531C5.04038 3.13995 8.48927 2.21582 12 2.21582C15.5107 2.21582 18.9596 3.13995 22 4.89531M22 33.7842C25.0404 32.0288 28.4893 31.1047 32 31.1047C35.5107 31.1047 38.9596 32.0288 42 33.7842V4.89531C38.9596 3.13995 35.5107 2.21582 32 2.21582C28.4893 2.21582 25.0404 3.13995 22 4.89531M22 33.7842V4.89531"
 										stroke="#644DC7"
-										stroke-width="4"
-										stroke-linecap="round"
-										stroke-linejoin="round"
+										strokeWidth="4"
+										strokeLinecap="round"
+										strokeLinejoin="round"
 									/>
 								</svg>
 								<span className="text-[28px] text-[#FFFFFF]">Estudiar en España</span>
@@ -177,9 +175,9 @@ export default function Asesorias() {
 										<path
 											d="M1 5L4.97059 8.5L13 1.5"
 											stroke="#644DC7"
-											stroke-width="2"
-											stroke-linecap="round"
-											stroke-linejoin="round"
+											strokeWidth="2"
+											strokeLinecap="round"
+											strokeLinejoin="round"
 										/>
 									</svg>
 									Resolución de dudas
@@ -195,9 +193,9 @@ export default function Asesorias() {
 										<path
 											d="M1 5L4.97059 8.5L13 1.5"
 											stroke="#644DC7"
-											stroke-width="2"
-											stroke-linecap="round"
-											stroke-linejoin="round"
+											strokeWidth="2"
+											strokeLinecap="round"
+											strokeLinejoin="round"
 										/>
 									</svg>
 									Preguntas ilimitadas
@@ -213,9 +211,9 @@ export default function Asesorias() {
 										<path
 											d="M1 5L4.97059 8.5L13 1.5"
 											stroke="#644DC7"
-											stroke-width="2"
-											stroke-linecap="round"
-											stroke-linejoin="round"
+											strokeWidth="2"
+											strokeLinecap="round"
+											strokeLinejoin="round"
 										/>
 									</svg>
 									Homologación
@@ -237,9 +235,9 @@ export default function Asesorias() {
 									<path
 										d="M15.3333 42V28.6667C15.3333 27.4879 15.8016 26.3575 16.6351 25.524C17.4686 24.6905 18.599 24.2222 19.7778 24.2222H24.2222C25.401 24.2222 26.5314 24.6905 27.3649 25.524C28.1984 26.3575 28.6667 27.4879 28.6667 28.6667V42M6.44444 22H2L22 2L42 22H37.5556V37.5556C37.5556 38.7343 37.0873 39.8648 36.2538 40.6983C35.4203 41.5317 34.2899 42 33.1111 42H10.8889C9.71015 42 8.57969 41.5317 7.74619 40.6983C6.9127 39.8648 6.44444 38.7343 6.44444 37.5556V22Z"
 										stroke="#FFE2C1"
-										stroke-width="4"
-										stroke-linecap="round"
-										stroke-linejoin="round"
+										strokeWidth="4"
+										strokeLinecap="round"
+										strokeLinejoin="round"
 									/>
 								</svg>
 								<span className="text-[28px] text-[#1E0E62]">Vivir en España</span>
@@ -256,9 +254,9 @@ export default function Asesorias() {
 										<path
 											d="M1 5L4.97059 8.5L13 1.5"
 											stroke="#FFE2C1"
-											stroke-width="2"
-											stroke-linecap="round"
-											stroke-linejoin="round"
+											strokeWidth="2"
+											strokeLinecap="round"
+											strokeLinejoin="round"
 										/>
 									</svg>
 									Resolución de dudas
@@ -274,9 +272,9 @@ export default function Asesorias() {
 										<path
 											d="M1 5L4.97059 8.5L13 1.5"
 											stroke="#FFE2C1"
-											stroke-width="2"
-											stroke-linecap="round"
-											stroke-linejoin="round"
+											strokeWidth="2"
+											strokeLinecap="round"
+											strokeLinejoin="round"
 										/>
 									</svg>
 									Preguntas ilimitadas
@@ -292,9 +290,9 @@ export default function Asesorias() {
 										<path
 											d="M1 5L4.97059 8.5L13 1.5"
 											stroke="#FFE2C1"
-											stroke-width="2"
-											stroke-linecap="round"
-											stroke-linejoin="round"
+											strokeWidth="2"
+											strokeLinecap="round"
+											strokeLinejoin="round"
 										/>
 									</svg>
 									Homologación
@@ -303,29 +301,8 @@ export default function Asesorias() {
 						</div>
 						<Image src="/how-3.webp" alt="white plane" width={439} height={238} />
 					</div>
-</div>
-</section>
-			<section className="max-w-screen-xl text-center px-6 flex flex-col w-full mx-auto py-20 items-center">
-				<p className="text-[#454F5F] max-w-prose mt-8">
-					Ya sea que estés comenzando o que hayas avanzado con los trámites de tu visa o estancia de
-					estudios, estoy para brindarte asesoría sobre{" "}
-					<strong>viajar, estudiar y vivir en España.</strong>
-				</p>
-				<div className="flex items-center gap-8 mt-16">
-					{consultances.map(({ fields: consultance }) => (
-						<AsesoriaCard
-							key={consultance.title}
-							name={consultance.title}
-							description={consultance.description}
-							services={consultance.services}
-							price_starting_at={consultance.price_starting_at}
-							price={consultance.price}
-							label={consultance.label}
-						/>
-					))}
 				</div>
 			</section>
 		</main>
 	)
 }
-
