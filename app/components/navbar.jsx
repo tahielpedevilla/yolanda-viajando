@@ -15,19 +15,36 @@ export default function Navbar() {
 				<nav>
 					<ul className="flex items-center gap-10 text-[#1E0E62]">
 						<li>
-							<Link href="/sobre-mi" className="px-6 py-3 rounded-full transition-all hover:bg-[#F5F3FF]">Sobre Mí</Link>
+							<Link
+								href="/sobre-mi"
+								className="px-6 py-3 rounded-full transition-all hover:bg-[#F5F3FF]"
+							>
+								Sobre Mí
+							</Link>
 						</li>
 						<li>
-							<Link href="/asesorias" className="px-6 py-3 rounded-full transition-all hover:bg-[#F5F3FF]">Asesorías</Link>
+							<Link
+								href="/asesorias"
+								className="px-6 py-3 rounded-full transition-all hover:bg-[#F5F3FF]"
+							>
+								Asesorías
+							</Link>
 						</li>
 						<li>
-							<Link href="/blog" className="px-6 py-3 rounded-full transition-all hover:bg-[#F5F3FF]">Blog</Link>
+							<Link
+								href="/blog"
+								className="px-6 py-3 rounded-full transition-all hover:bg-[#F5F3FF]"
+							>
+								Blog
+							</Link>
 						</li>
 					</ul>
 				</nav>
-				<Button size="default" variant="outline">
-					Escríbeme
-				</Button>
+				<Link href="/contact">
+					<Button size="default" variant="outline">
+						Escríbeme
+					</Button>
+				</Link>
 				<MenuMobile />
 			</div>
 		</header>

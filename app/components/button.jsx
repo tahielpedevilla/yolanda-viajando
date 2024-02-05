@@ -54,6 +54,17 @@ const variants = cva(
 					"focus-visible:ring-2",
 					"ring-[#1E0E62]",
 				],
+				yellow: [
+					"bg-[#F4A952]",
+					"text-[#1E0E62]",
+					"hover:bg-[#F4A952]",
+					"disabled:bg-gray-50",
+					"border",
+					"border-[#1E0E62]",
+					"ring-offset-2",
+					"focus-visible:ring-2",
+					"ring-[#1E0E62]",
+				],
 				outline: [
 					"bg-transparent",
 					"text-[#1E0E62]",
