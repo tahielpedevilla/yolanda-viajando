@@ -1,10 +1,7 @@
 import Image from "next/image";
 import { recoleta } from "../page";
-import { getConsultances } from "../services/contentful";
 import Button from "../components/button";
 import Planes from "../components/planes";
-
-const consultances = await getConsultances();
 
 export default function Asesorias() {
   return (
