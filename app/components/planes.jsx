@@ -4,7 +4,7 @@ import Button from "./button"
 export default function Planes() {
 	return (
 		<div className="flex justify-center gap-8 mt-16">
-			<article className="border flex-1 h-fit border-[#E5E7EB] rounded-[32px] p-8 flex flex-col gap-8 text-left hover:shadow-xl transition-shadow duration-300 ease-in-out">
+			<article className="border flex-1 h-fit border-[#E5E7EB] rounded-[32px] p-8 flex flex-col gap-8 text-left hover:shadow-[24px_36px_64px_rgba(77,77,77,0.15)] transition-shadow duration-300 bg-white">
 				<span className="text-[#27B3A3] bg-[#EFFFFD] py-2 px-3 rounded-full w-fit">
 					Por si ya comenzaste
 				</span>
@@ -35,7 +35,7 @@ export default function Planes() {
 					</Button>
 				</Link>
 			</article>
-			<article className="border flex-1 h-fit border-[#E5E7EB] rounded-[32px] p-8 flex flex-col gap-8 text-left hover:shadow-xl transition-shadow duration-300 ease-in-out">
+			<article className="border flex-1 h-fit border-[#E5E7EB] rounded-[32px] p-8 flex flex-col gap-8 text-left hover:shadow-[24px_36px_64px_rgba(77,77,77,0.15)] transition-shadow duration-300 bg-white">
 				<span className="text-[#E93A7D] bg-[#FFF0F6] py-2 px-3 rounded-full w-fit">
 					Más Popular
 				</span>
@@ -71,7 +71,7 @@ export default function Planes() {
 					</Button>
 				</Link>
 			</article>
-			<article className="border flex-1 h-fit border-[#E5E7EB] rounded-[32px] p-8 flex flex-col gap-8 text-left hover:shadow-xl transition-shadow duration-300 ease-in-out">
+			<article className="border flex-1 h-fit border-[#E5E7EB] rounded-[32px] p-8 flex flex-col gap-8 text-left hover:shadow-[24px_36px_64px_rgba(77,77,77,0.15)] transition-shadow duration-300 bg-white">
 				<span className="text-[#F4A952] bg-[#FFF8EF] py-2 px-3 rounded-full w-fit">
 					Comenzar de cero
 				</span>

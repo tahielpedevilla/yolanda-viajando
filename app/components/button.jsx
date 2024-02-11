@@ -43,6 +43,28 @@ const variants = cva(
 					"focus-visible:ring-2",
 					"ring-inherit",
 				],
+				tertiary: [
+					"bg-transparent",
+					"text-[#1E0E62]",
+					"hover:bg-[#F4A952]",
+					"disabled:bg-gray-50",
+					"border",
+					"border-[#1E0E62]",
+					"ring-offset-2",
+					"focus-visible:ring-2",
+					"ring-[#1E0E62]",
+				],
+				yellow: [
+					"bg-[#F4A952]",
+					"text-[#1E0E62]",
+					"hover:bg-[#F4A952]",
+					"disabled:bg-gray-50",
+					"border",
+					"border-[#1E0E62]",
+					"ring-offset-2",
+					"focus-visible:ring-2",
+					"ring-[#1E0E62]",
+				],
 				outline: [
 					"bg-transparent",
 					"text-[#1E0E62]",
@@ -120,9 +142,9 @@ const Arrow = () => {
 			<path
 				d="M8.33301 20H31.6663M31.6663 20L21.6663 30M31.6663 20L21.6663 10"
 				stroke="currentColor"
-				stroke-width="2"
-				stroke-linecap="round"
-				stroke-linejoin="round"
+				strokeWidth="2"
+				strokeLinecap="round"
+				strokeLinejoin="round"
 			/>
 		</svg>
 	)
