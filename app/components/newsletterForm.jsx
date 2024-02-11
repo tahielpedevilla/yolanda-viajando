@@ -4,12 +4,16 @@ import { subscribeToNewsletter } from "../services/mailing";
 
 export default function NewsletterForm() {
   const [email, setEmail] = useState("");
+  const [isLoading, setIsLoading] = useState(false);
+
+  const toggleIsLoading = () => setIsLoading((value) => !value);
 
   const onFormSubmit = async (e) => {
     e.preventDefault();
-
+    toggleIsLoading();
     const suscribed = await subscribeToNewsletter(email);
 
+    toggleIsLoading();
     if (!suscribed) {
       return alert("ocurrio un error al suscribirse al newsletter");
     }
@@ -30,7 +34,7 @@ export default function NewsletterForm() {
         value={email}
         onChange={(e) => setEmail(e.target.value)}
       />
-      <Button size="default" variant="primary">
+      <Button disabled={isLoading} size="default" variant="primary">
         Suscribirme
       </Button>
     </form>

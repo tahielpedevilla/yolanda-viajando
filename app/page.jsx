@@ -1,193 +1,212 @@
-import localFont from "next/font/local"
-import Image from "next/image"
-import { getConsultancesBasicInfo, getLatestArticles } from "./services/contentful"
-import { CalendarIcon, HeadphonesIcon, MsgIcon } from "./components/icons"
-import Button from "./components/button"
-import BlogCard from "./components/blogCard"
-import YouTubeCard from "./components/youtubeCard"
-import TestimonialCard from "./components/testimonialCard"
-import AsesoriaCard from "./components/asesoriaCard"
+import localFont from "next/font/local";
+import Image from "next/image";
+import {
+  getConsultancesBasicInfo,
+  getLatestArticles,
+} from "./services/contentful";
+import Button from "./components/button";
+import BlogCard from "./components/blogCard";
+import YouTubeCard from "./components/youtubeCard";
+import TestimonialCard from "./components/testimonialCard";
+import AsesoriaCard from "./components/asesoriaCard";
 
-export const recoleta = localFont({ src: "./recoleta-bold.ttf" })
+export const recoleta = localFont({ src: "./recoleta-bold.ttf" });
 
-const consultances = await getConsultancesBasicInfo()
-const latestArticles = await getLatestArticles(6)
+const consultances = await getConsultancesBasicInfo();
+const latestArticles = await getLatestArticles(6);
 
 const testimonials = [
-	{
-		name: "Iva Ryan",
-		description:
-			"Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, illo cupiditate! Debitis, sunt provident!",
-		country: "🇨🇴 Colombia",
-	},
-	{
-		name: "Iva Ryan",
-		description:
-			"Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, illo cupiditate! Debitis, sunt provident!",
-		country: "🇨🇴 Colombia",
-	},
-	{
-		name: "Iva Ryan",
-		description:
-			"Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, illo cupiditate! Debitis, sunt provident!",
-		country: "🇨🇴 Colombia",
-	},
-	{
-		name: "Iva Ryan",
-		description:
-			"Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, illo cupiditate! Debitis, sunt provident!",
-		country: "🇨🇴 Colombia",
-	},
-	{
-		name: "Iva Ryan",
-		description:
-			"Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, illo cupiditate! Debitis, sunt provident!",
-		country: "🇨🇴 Colombia",
-	},
-	{
-		name: "Iva Ryan",
-		description:
-			"Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, illo cupiditate! Debitis, sunt provident!",
-		country: "🇨🇴 Colombia",
-	},
-]
+  {
+    name: "Iva Ryan",
+    description:
+      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, illo cupiditate! Debitis, sunt provident!",
+    country: "🇨🇴 Colombia",
+  },
+  {
+    name: "Iva Ryan",
+    description:
+      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, illo cupiditate! Debitis, sunt provident!",
+    country: "🇨🇴 Colombia",
+  },
+  {
+    name: "Iva Ryan",
+    description:
+      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, illo cupiditate! Debitis, sunt provident!",
+    country: "🇨🇴 Colombia",
+  },
+  {
+    name: "Iva Ryan",
+    description:
+      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, illo cupiditate! Debitis, sunt provident!",
+    country: "🇨🇴 Colombia",
+  },
+  {
+    name: "Iva Ryan",
+    description:
+      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, illo cupiditate! Debitis, sunt provident!",
+    country: "🇨🇴 Colombia",
+  },
+  {
+    name: "Iva Ryan",
+    description:
+      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, illo cupiditate! Debitis, sunt provident!",
+    country: "🇨🇴 Colombia",
+  },
+];
 
 const latestYTVideos = [
-	{
-		title: "Medios económicos, todo lo que debes saber todo lo que debes saber",
-		href: "#",
-		img: "/banner-video-1.png",
-	},
-	{
-		title: "Medios económicos, todo lo que debes saber todo lo que debes saber",
-		href: "#",
-		img: "/banner-video-2.png",
-	},
-	{
-		title: "Medios económicos, todo lo que debes saber todo lo que debes saber",
-		href: "#",
-		img: "/banner-video-3.png",
-	},
-]
+  {
+    title: "Medios económicos, todo lo que debes saber todo lo que debes saber",
+    href: "#",
+    img: "/banner-video-1.png",
+  },
+  {
+    title: "Medios económicos, todo lo que debes saber todo lo que debes saber",
+    href: "#",
+    img: "/banner-video-2.png",
+  },
+  {
+    title: "Medios económicos, todo lo que debes saber todo lo que debes saber",
+    href: "#",
+    img: "/banner-video-3.png",
+  },
+];
 
 export default function Home() {
-	return (
-		<main>
-			<section className="max-w-screen-xl gap-12 px-6 flex items-center justify-between w-full mx-auto py-20">
-				<div className="flex flex-col flex-1">
-					<h1 className={`${recoleta.className} lg:text-[56px] text-[#1E0E62]`}>
-						Te ayudo <br /> a emigrar a España
-					</h1>
-					<svg
-						className="ml-10"
-						xmlns="http://www.w3.org/2000/svg"
-						width="405"
-						height="10"
-						viewBox="0 0 405 10"
-						fill="none"
-					>
-						<path
-							fillRule="evenodd"
-							clipRule="evenodd"
-							d="M401.726 3.09556C322.135 -3.34073 241.417 2.43588 161.739 2.43819C109.053 2.42868 56.3383 1.08745 3.69288 1.26026C2.11453 1.26796 0.840583 2.63289 0.848653 4.32083C0.857677 6.00876 2.14576 7.36892 3.72316 7.36122C56.3629 7.18853 109.071 8.52986 161.753 8.53947C241.287 8.53969 321.853 2.7556 401.301 9.18427C402.876 9.30883 404.245 8.05406 404.368 6.37397C404.481 4.69405 403.292 3.23045 401.726 3.09556Z"
-							fill="#F4A952"
-						/>
-					</svg>
-					<p className="text-[#454F5F] leading-relaxed mt-10 max-w-lg">
-						¡Hola! Soy Yolanda, asesora migratoria y apasionada viajera. Estoy aquí para ayudarte a
-						lograr tu sueño de estudiar y vivir en España. Comienza a escribir un nuevo capítulo de
-						tu vida en Europa ¡Agenda tu asesoría hoy!
-					</p>
-					<Button className="lg:max-w-xs mt-10" variant="primary" size="large">
-						Quiero una asesoría
-					</Button>
-				</div>
-				<div className="flex flex-1">
-					<Image src="/hero-home.png" alt="yolanda viajando" width={510} height={411} />
-				</div>
-			</section>
-			<section className="max-w-screen-xl text-center px-6 flex flex-col w-full mx-auto py-20 items-center">
-				<h2 className={`${recoleta.className} lg:text-[40px] text-[#1E0E62]`}>
-					Emigra tranquilo, yo te asesoro
-				</h2>
-				<p className="text-[#454F5F] max-w-prose mt-8">
-					Ya sea que estés comenzando o que hayas avanzado con los trámites de tu visa o estancia de
-					estudios, estoy para brindarte asesoría sobre{" "}
-					<strong>viajar, estudiar y vivir en España.</strong>
-				</p>
-				<div className="grid grid-cols-3 gap-8 mt-16">
-					{consultances.map(({ fields: consultance }) => (
-						<AsesoriaCard
-							key={consultance.title}
-							name={consultance.title}
-							description={consultance.description}
-							iconAlias={consultance.iconAlias}
-						/>
-					))}
-				</div>
-			</section>
-			<section className="bg-[#1E0E62]">
-				<div className="max-w-screen-xl px-6 flex flex-col w-full mx-auto py-20 items-center">
-					<h2 className={`${recoleta.className} text-center lg:text-[40px] text-[#ffffff]`}>
-						¿Qué dicen de mis asesorías?
-					</h2>
-					<svg
-						xmlns="http://www.w3.org/2000/svg"
-						width="412"
-						height="7"
-						viewBox="0 0 412 7"
-						fill="none"
-					>
-						<path
-							fillRule="evenodd"
-							clipRule="evenodd"
-							d="M409.149 1.74648C328.004 -2.0133 245.61 2.05637 164.325 2.42193C110.575 2.65659 56.8084 2.03819 3.09942 2.38946C1.48916 2.40161 0.178441 3.28188 0.172982 4.36324C0.168495 5.44458 1.47153 6.31009 3.08082 6.29796C56.784 5.94678 110.545 6.56527 164.289 6.3307C245.428 5.96742 327.666 1.89366 408.665 5.64921C410.271 5.7218 411.678 4.91167 411.817 3.83475C411.946 2.75797 410.745 1.82574 409.149 1.74648Z"
-							fill="#F4A952"
-						/>
-					</svg>
-					<div className="mt-12 grid grid-cols-3 gap-6">
-						{testimonials.map((testimonial) => (
-							<TestimonialCard
-								key={testimonial.name}
-								name={testimonial.name}
-								description={testimonial.description}
-								country={testimonial.country}
-								avatarImg={testimonial.avatarImg}
-							/>
-						))}
-					</div>
-					<Button variant="link" size="default" className="mt-14">
-						Ver más
-					</Button>
-				</div>
-			</section>
-			<section className="max-w-screen-xl px-6 flex flex-col justify-center w-full mx-auto py-20">
-				<h2 className={`${recoleta.className} text-center lg:text-[40px] text-[#1E0E62]`}>
-					Lo último en YouTube
-				</h2>
-				<div className="mt-12 grid grid-cols-3 gap-6">
-					{latestYTVideos.map((video) => (
-						<YouTubeCard title={video.title} img={video.img} href={video.href} key={video.title} />
-					))}
-				</div>
-			</section>
-			<section className="max-w-screen-xl px-6 flex flex-col justify-center w-full mx-auto py-20">
-				<h2 className={`${recoleta.className} text-center lg:text-[40px] text-[#1E0E62]`}>
-					Lee más sobre vivir en España
-				</h2>
-				<div className="mt-12 grid grid-cols-3 gap-x-6 gap-y-12">
-					{latestArticles.map(({ fields: article }) => (
-						<BlogCard
-							title={article.title}
-							label={article.tags[0]}
-							img={`https:${article.thumbnail.fields.file.url}`}
-							href={`/blog/${article.url}`}
-							date={article.date}
-							key={article.title}
-						/>
-					))}
-				</div>
-			</section>
-		</main>
-	)
+  return (
+    <main>
+      <section className="max-w-screen-xl gap-12 px-6 flex items-center justify-between w-full mx-auto py-20">
+        <div className="flex flex-col flex-1">
+          <h1 className={`${recoleta.className} lg:text-[56px] text-[#1E0E62]`}>
+            Te ayudo <br /> a emigrar a España
+          </h1>
+          <svg
+            className="ml-10"
+            xmlns="http://www.w3.org/2000/svg"
+            width="405"
+            height="10"
+            viewBox="0 0 405 10"
+            fill="none"
+          >
+            <path
+              fillRule="evenodd"
+              clipRule="evenodd"
+              d="M401.726 3.09556C322.135 -3.34073 241.417 2.43588 161.739 2.43819C109.053 2.42868 56.3383 1.08745 3.69288 1.26026C2.11453 1.26796 0.840583 2.63289 0.848653 4.32083C0.857677 6.00876 2.14576 7.36892 3.72316 7.36122C56.3629 7.18853 109.071 8.52986 161.753 8.53947C241.287 8.53969 321.853 2.7556 401.301 9.18427C402.876 9.30883 404.245 8.05406 404.368 6.37397C404.481 4.69405 403.292 3.23045 401.726 3.09556Z"
+              fill="#F4A952"
+            />
+          </svg>
+          <p className="text-[#454F5F] leading-relaxed mt-10 max-w-lg">
+            ¡Hola! Soy Yolanda, asesora migratoria y apasionada viajera. Estoy
+            aquí para ayudarte a lograr tu sueño de estudiar y vivir en España.
+            Comienza a escribir un nuevo capítulo de tu vida en Europa ¡Agenda
+            tu asesoría hoy!
+          </p>
+          <Button className="lg:max-w-xs mt-10" variant="primary" size="large">
+            Quiero una asesoría
+          </Button>
+        </div>
+        <div className="flex flex-1">
+          <Image
+            src="/hero-home.png"
+            alt="yolanda viajando"
+            width={510}
+            height={411}
+          />
+        </div>
+      </section>
+      <section className="max-w-screen-xl text-center px-6 flex flex-col w-full mx-auto py-20 items-center">
+        <h2 className={`${recoleta.className} lg:text-[40px] text-[#1E0E62]`}>
+          Emigra tranquilo, yo te asesoro
+        </h2>
+        <p className="text-[#454F5F] max-w-prose mt-8">
+          Ya sea que estés comenzando o que hayas avanzado con los trámites de
+          tu visa o estancia de estudios, estoy para brindarte asesoría sobre{" "}
+          <strong>viajar, estudiar y vivir en España.</strong>
+        </p>
+        <div className="grid grid-cols-3 gap-8 mt-16">
+          {consultances.map(({ fields: consultance }) => (
+            <AsesoriaCard
+              key={consultance.title}
+              name={consultance.title}
+              description={consultance.description}
+              iconAlias={consultance.iconAlias}
+            />
+          ))}
+        </div>
+      </section>
+      <section className="bg-[#1E0E62]">
+        <div className="max-w-screen-xl px-6 flex flex-col w-full mx-auto py-20 items-center">
+          <h2
+            className={`${recoleta.className} text-center lg:text-[40px] text-[#ffffff]`}
+          >
+            ¿Qué dicen de mis asesorías?
+          </h2>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="412"
+            height="7"
+            viewBox="0 0 412 7"
+            fill="none"
+          >
+            <path
+              fillRule="evenodd"
+              clipRule="evenodd"
+              d="M409.149 1.74648C328.004 -2.0133 245.61 2.05637 164.325 2.42193C110.575 2.65659 56.8084 2.03819 3.09942 2.38946C1.48916 2.40161 0.178441 3.28188 0.172982 4.36324C0.168495 5.44458 1.47153 6.31009 3.08082 6.29796C56.784 5.94678 110.545 6.56527 164.289 6.3307C245.428 5.96742 327.666 1.89366 408.665 5.64921C410.271 5.7218 411.678 4.91167 411.817 3.83475C411.946 2.75797 410.745 1.82574 409.149 1.74648Z"
+              fill="#F4A952"
+            />
+          </svg>
+          <div className="mt-12 grid grid-cols-3 gap-6">
+            {testimonials.map((testimonial) => (
+              <TestimonialCard
+                key={testimonial.name}
+                name={testimonial.name}
+                description={testimonial.description}
+                country={testimonial.country}
+                avatarImg={testimonial.avatarImg}
+              />
+            ))}
+          </div>
+          <Button variant="link" size="default" className="mt-14">
+            Ver más
+          </Button>
+        </div>
+      </section>
+      <section className="max-w-screen-xl px-6 flex flex-col justify-center w-full mx-auto py-20">
+        <h2
+          className={`${recoleta.className} text-center lg:text-[40px] text-[#1E0E62]`}
+        >
+          Lo último en YouTube
+        </h2>
+        <div className="mt-12 grid grid-cols-3 gap-6">
+          {latestYTVideos.map((video) => (
+            <YouTubeCard
+              title={video.title}
+              img={video.img}
+              href={video.href}
+              key={video.title}
+            />
+          ))}
+        </div>
+      </section>
+      <section className="max-w-screen-xl px-6 flex flex-col justify-center w-full mx-auto py-20">
+        <h2
+          className={`${recoleta.className} text-center lg:text-[40px] text-[#1E0E62]`}
+        >
+          Lee más sobre vivir en España
+        </h2>
+        <div className="mt-12 grid grid-cols-3 gap-x-6 gap-y-12">
+          {latestArticles.map(({ fields: article }) => (
+            <BlogCard
+              title={article.title}
+              label={article.tags[0]}
+              img={`https:${article.thumbnail.fields.file.url}`}
+              href={`/blog/${article.url}`}
+              date={article.date}
+              key={article.title}
+            />
+          ))}
+        </div>
+      </section>
+    </main>
+  );
 }

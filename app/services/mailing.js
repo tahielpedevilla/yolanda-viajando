@@ -11,10 +11,21 @@ export async function sendContactEmail({
     headers: {
       "Content-Type": "application/json",
     },
-    body: { firstName, lastName, email, phone, nacionality, description },
+    body: JSON.stringify({
+      firstName,
+      lastName,
+      email,
+      phone,
+      nacionality,
+      description,
+    }),
   });
 
-  return response;
+  const json = await response.json();
+
+  if (!json?.response?.body?.messageId) return false;
+
+  return true;
 }
 
 export async function subscribeToNewsletter(email) {
