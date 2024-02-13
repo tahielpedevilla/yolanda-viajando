@@ -27,9 +27,7 @@ export default function SobreMi() {
 			<section className="max-w-screen-xl gap-12 px-6 w-full mx-auto py-20">
 				<div className="flex items-center justify-between">
 					<div className="flex flex-col flex-1">
-						<h1 className={`${recoleta.className} lg:text-[56px] text-[#3E376C]`}>
-							¡Hola, soy Yolanda!
-						</h1>
+						<h1 className="font-recoleta lg:text-[56px] text-[#3E376C]">¡Hola, soy Yolanda!</h1>
 						<svg
 							className="ml-12"
 							xmlns="http://www.w3.org/2000/svg"
@@ -39,8 +37,8 @@ export default function SobreMi() {
 							fill="none"
 						>
 							<path
-								fill-rule="evenodd"
-								clip-rule="evenodd"
+								fillRule="evenodd"
+								clipRule="evenodd"
 								d="M401.726 3.09556C322.135 -3.34073 241.417 2.43588 161.739 2.43819C109.053 2.42868 56.3383 1.08745 3.69288 1.26026C2.11453 1.26796 0.840583 2.63289 0.848653 4.32083C0.857677 6.00876 2.14576 7.36892 3.72316 7.36122C56.3629 7.18853 109.071 8.52986 161.753 8.53947C241.287 8.53969 321.853 2.7556 401.301 9.18427C402.876 9.30883 404.245 8.05406 404.368 6.37397C404.481 4.69405 403.292 3.23045 401.726 3.09556Z"
 								fill="#F4A952"
 							/>
@@ -103,7 +101,7 @@ export default function SobreMi() {
 					</div>
 				</div>
 				<div className="mt-20">
-					<h2 className={`${recoleta.className} text-center lg:text-[40px] text-[#1E0E62]`}>
+					<h2 className="font-recoleta text-center lg:text-[40px] text-[#1E0E62]">
 						Lo último en YouTube
 					</h2>
 					<div className="mt-12 grid grid-cols-3 gap-6">

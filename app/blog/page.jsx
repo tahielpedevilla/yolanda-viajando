@@ -9,7 +9,7 @@ export default function Blog() {
 		<main>
 			<section className="max-w-screen-xl gap-12 px-6 w-full mx-auto py-20">
 				<div className="flex flex-col items-center">
-					<h1 className={`${recoleta.className} text-center lg:text-[56px] text-[#1E0E62]`}>
+					<h1 className="text-center lg:text-[56px] text-[#1E0E62] font-recoleta">
 						Explora mi blog
 					</h1>
 					<svg
@@ -20,8 +20,8 @@ export default function Blog() {
 						xmlns="http://www.w3.org/2000/svg"
 					>
 						<path
-							fill-rule="evenodd"
-							clip-rule="evenodd"
+							fillRule="evenodd"
+							clipRule="evenodd"
 							d="M378.368 3.42093C303.43 -3.09807 227.445 2.59444 152.433 2.51385C102.832 2.44951 53.2028 1.05346 3.64031 1.17148C2.1544 1.17754 0.956471 2.54112 0.965826 4.22904C0.976077 5.91694 2.19015 7.27841 3.67517 7.27236C53.2322 7.15444 102.856 8.55059 152.452 8.61502C227.329 8.69801 303.171 2.99786 377.973 9.50908C379.456 9.63527 380.744 8.38196 380.858 6.70202C380.963 5.02224 379.842 3.55744 378.368 3.42093Z"
 							fill="#F4A952"
 						/>

@@ -10,16 +10,16 @@ export default function Navbar() {
 		>
 			<div className="max-w-screen-xl px-6 flex items-center justify-between w-full mx-auto">
 				<Link href="/">
-					<Image src="/logo.svg" alt="logo" width={130} height={40} />
+					<Image src="/logo.svg" alt="logo" width={130} height={40} className="relative z-10" />
 				</Link>
-				<nav>
+				<nav className="hidden lg:block">
 					<ul className="flex items-center gap-10 text-[#1E0E62]">
 						<li>
 							<Link
 								href="/sobre-mi"
 								className="px-6 py-3 rounded-full transition-all hover:bg-[#F5F3FF]"
 							>
-								Sobre Mí
+								Sobre mí
 							</Link>
 						</li>
 						<li>
@@ -40,7 +40,7 @@ export default function Navbar() {
 						</li>
 					</ul>
 				</nav>
-				<Link href="/contact">
+				<Link href="/contact" className="hidden lg:block">
 					<Button size="default" variant="outline">
 						Escríbeme
 					</Button>
