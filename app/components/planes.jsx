@@ -21,15 +21,15 @@ const colors = [
 
 export default function Planes() {
 	return (
-		<div className="flex justify-center gap-8 mt-16">
+		<div className="grid grid-cols-1 lg:grid-cols-3 justify-center gap-8 mt-16">
 			{consultances.map(({ fields: c }, i) => (
 				<article
 					key={c.title}
-					className="border flex-1 h-fit border-[#E5E7EB] rounded-[32px] p-8 flex flex-col gap-8 text-left hover:shadow-[24px_36px_64px_rgba(77,77,77,0.15)] transition-shadow duration-300 bg-white"
+					className="border flex-1 h-fit border-[#E5E7EB] rounded-[32px] p-8 flex flex-col gap-6 md:gap-8 text-left hover:shadow-[24px_36px_64px_rgba(77,77,77,0.15)] transition-shadow duration-300 bg-white"
 				>
 					<span
 						style={{ color: colors[i].text, backgroundColor: colors[i].bg }}
-						className="py-2 px-3 rounded-full w-fit"
+						className="py-2 px-3 rounded-full w-fit text-xs md:text-base"
 					>
 						{c.label}
 					</span>
@@ -43,7 +43,7 @@ export default function Planes() {
 								<span className="text-lg">$</span>
 							)}
 						</span>
-						<span className="text-[58px] font-bold leading-none tracking-tighter text-[#1E0E62]">
+						<span className="text-[32px] md:text-[58px] font-bold leading-none tracking-tighter text-[#1E0E62]">
 							{c.price}
 						</span>
 						<span className="text-xs font-bold text-[#C8C9D0] self-end mb-1.5">/pago único</span>
@@ -52,7 +52,7 @@ export default function Planes() {
 						<p className="text-[#1E0E62] text-[20px] font-bold">{c.title}</p>
 						<p className="text-sm text-[#454F5F]">{c.description}</p>
 					</div>
-					<ul className="px-6 space-y-4">
+					<ul className="px-6 space-y-4 text-sm md:text-base">
 						{c.services.map((s) => (
 							<li key={s} className="flex items-center">
 								<CheckIcon /> {s}

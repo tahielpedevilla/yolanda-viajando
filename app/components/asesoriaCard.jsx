@@ -19,7 +19,7 @@ export default function AsesoriaCard({ name, description, iconAlias }) {
       <Link href={`/asesorias`} className="mt-auto w-full">
         <Button
           withArrow
-          className="flex w-full items-center flex-row"
+          className="flex w-full items-center flex-row whitespace-nowrap"
           size="default"
           variant="tertiary"
         >

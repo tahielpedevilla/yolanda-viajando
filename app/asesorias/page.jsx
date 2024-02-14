@@ -6,13 +6,29 @@ import Planes from "../components/planes"
 export default function Asesorias() {
 	return (
 		<main>
-			<section className="bg-[#1E0E62] py-20">
-				<div className="max-w-screen-xl gap-12 px-6 flex items-center justify-between w-full mx-auto">
+			<section className="bg-[#1E0E62] py-6 md:py-20">
+				<div className="max-w-screen-xl flex-col md:flex-row gap-12 px-6 flex items-center justify-between w-full mx-auto">
 					<div className="flex flex-col flex-1">
-						<h1 className="font-recoleta lg:text-[56px] text-white">
+						<h1 className="font-recoleta text-[32px] md:text-[56px] text-white">
 							Aquí comienza <br /> tu viaje
 						</h1>
 						<svg
+							className="md:hidden"
+							width="122"
+							height="18"
+							viewBox="0 0 122 18"
+							fill="none"
+							xmlns="http://www.w3.org/2000/svg"
+						>
+							<path
+								fill-rule="evenodd"
+								clip-rule="evenodd"
+								d="M120.536 8.91891C96.5317 1.49485 72.3409 6.26698 48.3913 5.27904C32.5544 4.61472 16.6926 2.61864 0.87044 2.1371C0.396111 2.12519 0.0301474 3.47399 0.0535516 5.16166C0.077242 6.84932 0.481324 8.22519 0.955367 8.2371C16.7759 8.71867 32.6359 10.7148 48.4711 11.3791C72.3777 12.3678 96.5226 7.58633 120.483 15.001C120.958 15.1451 121.354 13.9076 121.37 12.2294C121.383 10.5513 121.008 9.07323 120.536 8.91891Z"
+								fill="#F4A952"
+							/>
+						</svg>
+						<svg
+							className="hidden md:block"
 							xmlns="http://www.w3.org/2000/svg"
 							width="213"
 							height="19"
@@ -26,12 +42,12 @@ export default function Asesorias() {
 								fill="#F4A952"
 							/>
 						</svg>
-						<p className="text-white leading-relaxed mt-10 max-w-lg">
+						<p className="text-white leading-relaxed mt-7 md:mt-10 max-w-lg">
 							¿Quieres estudiar en España y no sabes por dónde empezar? ¿Te sientes perdido en el
 							proceso? Estoy aquí para que tomes decisiones estratégicas, con mi asesoría podrás
 							migrar de la manera correcta. ¡Estoy aquí para guiarte en cada paso del camino!
 						</p>
-						<Button className="lg:max-w-xs mt-10" variant="secondary" size="large">
+						<Button className="lg:max-w-xs mt-7 md:mt-10" variant="secondary" size="large">
 							Quiero una asesoría
 						</Button>
 					</div>
@@ -40,8 +56,10 @@ export default function Asesorias() {
 					</div>
 				</div>
 			</section>
-			<section className="max-w-screen-xl text-center px-6 flex flex-col w-full mx-auto py-20 items-center">
-				<h2 className="font-recoleta lg:text-[40px] text-[#1E0E62]">Asesorías personalizadas</h2>
+			<section className="max-w-screen-xl text-center px-6 flex flex-col w-full mx-auto py-6 md:py-20 items-center">
+				<h2 className="font-recoleta text-2xl lg:text-[40px] text-[#1E0E62]">
+					Asesorías personalizadas
+				</h2>
 				<p className="text-[#454F5F] max-w-prose mt-8">
 					Elige la opción que mejor se adapte a tu caso, ya sea que estés comenzando o que hayas
 					avanzado en el proceso. Contarás con mi experiencia y conocimientos para que logres
@@ -49,16 +67,18 @@ export default function Asesorias() {
 				</p>
 				<Planes />
 			</section>
-			<section className="max-w-screen-xl text-center px-6 flex flex-col w-full mx-auto py-20 items-center">
-				<h2 className="font-recoleta lg:text-[40px] text-[#1E0E62]">Te asesoro en estos temas</h2>
+			<section className="max-w-screen-xl text-center px-6 flex flex-col w-full mx-auto py-6 md:py-20 items-center">
+				<h2 className="font-recoleta text-2xl lg:text-[40px] text-[#1E0E62]">
+					Te asesoro en estos temas
+				</h2>
 				<p className="text-[#454F5F] max-w-prose mt-8">
 					Elige la opción que mejor se adapte a tu proceso, ya sea que estés comenzando o que hayas
 					avanzado por tu cuenta en el proceso.
 				</p>
-				<div className="flex flex-col items-center w-full mt-16 gap-8">
-					<div className="px-14 py-12 bg-[url('/bg-how-1.webp')] bg-cover rounded-[32px] w-full flex items-center justify-between">
-						<div className="flex flex-col pl-8">
-							<div className="flex items-center gap-4">
+				<div className="flex flex-col items-center w-full mt-6 lg:mt-16 gap-8">
+					<div className="py-5 px-4 lg:px-14 lg:py-12 bg-[url('/bg-how-1.webp')] bg-cover rounded-3xl lg:rounded-[32px] w-full flex flex-col-reverse lg:flex-row lg:items-center justify-between">
+						<div className="flex flex-col lg:pl-8">
+							<div className="flex items-center gap-4 mt-7 lg:mt-0">
 								<svg
 									className="w-10 h-10"
 									width="44"
@@ -75,9 +95,9 @@ export default function Asesorias() {
 										strokeLinejoin="round"
 									/>
 								</svg>
-								<span className="text-[28px] text-[#1E0E62]">Viajar a España</span>
+								<span className="text-xl lg:text-[28px] text-[#1E0E62]">Viajar a España</span>
 							</div>
-							<ul className="space-y-4 text-[#1E0E62] mt-4">
+							<ul className="space-y-2 lg:space-y-4 pb-2 lg:pb-0 text-[#1E0E62] mt-4 text-sm lg:text-base">
 								<li className="flex items-center gap-4">
 									<svg
 										width="14"
@@ -134,11 +154,17 @@ export default function Asesorias() {
 								</li>
 							</ul>
 						</div>
-						<Image src="/how-1.webp" alt="white plane" width={439} height={238} />
+						<Image
+							className="w-full lg:w-fit object-cover lg:object-none rounded-3xl lg:rounded-[32px]"
+							src="/how-1.webp"
+							alt="white plane"
+							width={439}
+							height={238}
+						/>
 					</div>
-					<div className="px-14 py-12 bg-[url('/bg-how-2.webp')] bg-cover rounded-[32px] w-full flex flex-row-reverse items-center justify-between">
+					<div className="py-5 px-4 lg:px-14 lg:py-12 bg-[url('/bg-how-2.webp')] bg-cover rounded-3xl lg:rounded-[32px] w-full flex flex-col-reverse lg:flex-row-reverse lg:items-center justify-between">
 						<div className="flex flex-col pr-8">
-							<div className="flex items-center gap-4">
+							<div className="flex items-center gap-4 mt-7 lg:mt-0">
 								<svg
 									width="44"
 									height="36"
@@ -156,7 +182,7 @@ export default function Asesorias() {
 								</svg>
 								<span className="text-[28px] text-[#FFFFFF]">Estudiar en España</span>
 							</div>
-							<ul className="space-y-4 text-[#DDDDDD] mt-4">
+							<ul className="space-y-2 lg:space-y-4 pb-2 lg:pb-0 text-[#DDDDDD] mt-4">
 								<li className="flex items-center gap-4">
 									<svg
 										width="14"
@@ -213,11 +239,17 @@ export default function Asesorias() {
 								</li>
 							</ul>
 						</div>
-						<Image src="/how-2.webp" alt="white plane" width={439} height={238} />
+						<Image
+							className="w-full lg:w-fit object-cover lg:object-none rounded-3xl lg:rounded-[32px]"
+							src="/how-2.webp"
+							alt="white plane"
+							width={439}
+							height={238}
+						/>
 					</div>
-					<div className="px-14 py-12 bg-[url('/bg-how-3.webp')] bg-cover rounded-[32px] w-full flex items-center justify-between">
-						<div className="flex flex-col pl-8">
-							<div className="flex items-center gap-4">
+					<div className="py-5 px-4 lg:px-14 lg:py-12 bg-[url('/bg-how-3.webp')] bg-cover rounded-3xl lg:rounded-[32px] w-full flex flex-col-reverse lg:flex-row lg:items-center justify-between">
+						<div className="flex flex-col lg:pl-8">
+							<div className="flex items-center gap-4 mt-7 lg:mt-0">
 								<svg
 									width="44"
 									height="44"
@@ -233,9 +265,9 @@ export default function Asesorias() {
 										strokeLinejoin="round"
 									/>
 								</svg>
-								<span className="text-[28px] text-[#1E0E62]">Vivir en España</span>
+								<span className="text-xl lg:text-[28px] text-[#1E0E62]">Vivir en España</span>
 							</div>
-							<ul className="space-y-4 text-[#1E0E62] mt-4">
+							<ul className="space-y-2 lg:space-y-4 pb-2 lg:pb-0 text-[#1E0E62] mt-4 text-sm lg:text-base">
 								<li className="flex items-center gap-4">
 									<svg
 										width="14"
@@ -292,7 +324,13 @@ export default function Asesorias() {
 								</li>
 							</ul>
 						</div>
-						<Image src="/how-3.webp" alt="white plane" width={439} height={238} />
+						<Image
+							className="w-full lg:w-fit object-cover lg:object-none rounded-3xl lg:rounded-[32px]"
+							src="/how-3.webp"
+							alt="white plane"
+							width={439}
+							height={238}
+						/>
 					</div>
 				</div>
 			</section>

@@ -76,8 +76,8 @@ function MenuIcon() {
 				x2="0.998241"
 				y2="1.89062"
 				stroke="#1E0E62"
-				stroke-width="2"
-				stroke-linecap="round"
+				strokeWidth="2"
+				strokeLinecap="round"
 			/>
 			<line
 				x1="21"
@@ -85,8 +85,8 @@ function MenuIcon() {
 				x2="0.998241"
 				y2="9.92578"
 				stroke="#1E0E62"
-				stroke-width="2"
-				stroke-linecap="round"
+				strokeWidth="2"
+				strokeLinecap="round"
 			/>
 			<line
 				x1="21"
@@ -94,8 +94,8 @@ function MenuIcon() {
 				x2="0.998241"
 				y2="17.8906"
 				stroke="#1E0E62"
-				stroke-width="2"
-				stroke-linecap="round"
+				strokeWidth="2"
+				strokeLinecap="round"
 			/>
 		</svg>
 	)
