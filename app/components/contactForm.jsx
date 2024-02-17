@@ -42,7 +42,7 @@ export default function ContactForm() {
 
 	return (
 		<div className="bg-[#1E0E62] px-4 py-5 md:p-11 rounded-3xl flex-1">
-			{!isSubmitted ? (
+			{isSubmitted ? (
 				<div>
 					<p className="text-xl leading-normal lg:text-[32px] text-white mb-6">
 						Gracias por escribirme, pronto estaremos en contacto para ayudarte en lo que necesites.
