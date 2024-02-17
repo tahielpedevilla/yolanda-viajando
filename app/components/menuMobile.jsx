@@ -27,7 +27,7 @@ export default function MenuMobile() {
 					isMobileMenuOpen ? "z-[100]" : "z-0"
 				}`}
 			>
-				<Link href="/" className="lg:hidden">
+				<Link href="/" className="lg:hidden" onClick={toggleMenuMobile}>
 					<Image src="/logo-white.svg" alt="logo" width={130} height={40} />
 				</Link>
 				<button
