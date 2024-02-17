@@ -41,21 +41,41 @@ export default function ContactForm() {
 	}
 
 	return (
-		<div className="bg-[#1E0E62] p-11 rounded-3xl">
-			{isSubmitted ? (
+		<div className="bg-[#1E0E62] px-4 py-5 md:p-11 rounded-3xl flex-1">
+			{!isSubmitted ? (
 				<div>
-					<p>
+					<p className="text-xl leading-normal lg:text-[32px] text-white mb-6">
 						Gracias por escribirme, pronto estaremos en contacto para ayudarte en lo que necesites.
 					</p>
 					<Yolanda />
-					<Button onClick={resetForm} variant="yellow" size="large" className="max-w-[280px]">
+					<svg
+						width="106"
+						height="23"
+						viewBox="0 0 106 23"
+						fill="none"
+						xmlns="http://www.w3.org/2000/svg"
+					>
+						<path
+							fill-rule="evenodd"
+							clip-rule="evenodd"
+							d="M104.256 11.8953C83.151 4.46458 62.5738 9.22349 41.8789 8.2255C28.1936 7.55455 14.4116 5.55252 0.749258 5.06425C0.339822 5.05214 0.100691 6.40006 0.216261 8.08684C0.332078 9.77362 0.758079 11.1489 1.16727 11.161C14.8281 11.6493 28.6086 13.6514 42.2925 14.3224C62.9504 15.3211 83.4875 10.5528 104.555 17.9741C104.973 18.1183 105.244 16.8817 105.163 15.2044C105.079 13.5272 104.672 12.0497 104.256 11.8953Z"
+							fill="#F4A952"
+						/>
+					</svg>
+
+					<Button
+						onClick={resetForm}
+						variant="yellow"
+						size="large"
+						className="lg:max-w-[280px] mt-20"
+					>
 						Enviar otro mensaje
 					</Button>
 				</div>
 			) : (
-				<form onSubmit={onFormSubmit} className="gap-6 flex flex-col">
-					<div className="flex items-center gap-4">
-						<label className="flex flex-col text-[#D8D8D8] uppercase text-xs font-medium">
+				<form onSubmit={onFormSubmit} className="gap-6 flex flex-col flex-1">
+					<div className="flex items-center gap-4 w-full flex-col md:flex-row">
+						<label className="flex flex-col w-full text-[#D8D8D8] uppercase text-xs font-medium">
 							Nombre
 							<input
 								type="text"
@@ -70,7 +90,7 @@ export default function ContactForm() {
 								}
 							/>
 						</label>
-						<label className="flex flex-col text-[#D8D8D8] uppercase text-xs font-medium">
+						<label className="flex flex-col w-full text-[#D8D8D8] uppercase text-xs font-medium">
 							Apellido
 							<input
 								type="text"
@@ -86,7 +106,7 @@ export default function ContactForm() {
 							/>
 						</label>
 					</div>
-					<label className="flex flex-col text-[#D8D8D8] uppercase text-xs font-medium w-full">
+					<label className="flex flex-col w-full text-[#D8D8D8] uppercase text-xs font-medium">
 						Email
 						<input
 							type="email"
@@ -102,8 +122,8 @@ export default function ContactForm() {
 							}
 						/>
 					</label>
-					<div className="flex items-center gap-4">
-						<label className="flex flex-col text-[#D8D8D8] uppercase text-xs font-medium">
+					<div className="flex items-center gap-4 w-full flex-col md:flex-row">
+						<label className="flex flex-col w-full text-[#D8D8D8] uppercase text-xs font-medium">
 							Nacionalidad
 							<input
 								type="text"
@@ -118,7 +138,7 @@ export default function ContactForm() {
 								}
 							/>
 						</label>
-						<label className="flex flex-col text-[#D8D8D8] uppercase text-xs font-medium">
+						<label className="flex flex-col w-full text-[#D8D8D8] uppercase text-xs font-medium">
 							Telefono
 							<input
 								type="text"
@@ -134,7 +154,7 @@ export default function ContactForm() {
 							/>
 						</label>
 					</div>
-					<label className="flex flex-col text-[#D8D8D8] uppercase text-xs font-medium">
+					<label className="flex flex-col w-full text-[#D8D8D8] uppercase text-xs font-medium">
 						Consulta
 						<textarea
 							className="placeholder:text-[#95A1B2] text-[#22272F] mt-2 rounded-2xl h-32 resize-none"
@@ -151,7 +171,7 @@ export default function ContactForm() {
 					<Link className="underline text-[#95A1B2]" href="#">
 						Al enviar mi información, acepto la política de privacidad
 					</Link>
-					<Button disabled={isLoading} variant="yellow" size="large" className="max-w-[280px]">
+					<Button disabled={isLoading} variant="yellow" size="large" className="md:max-w-[280px]">
 						Enviar
 					</Button>
 				</form>

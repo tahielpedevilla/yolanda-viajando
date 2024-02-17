@@ -42,7 +42,7 @@ export default function Asesorias() {
 								fill="#F4A952"
 							/>
 						</svg>
-						<p className="text-white leading-relaxed mt-7 md:mt-10 max-w-lg">
+						<p className="text-white leading-relaxed mt-7 md:mt-10 lg:max-w-lg">
 							¿Quieres estudiar en España y no sabes por dónde empezar? ¿Te sientes perdido en el
 							proceso? Estoy aquí para que tomes decisiones estratégicas, con mi asesoría podrás
 							migrar de la manera correcta. ¡Estoy aquí para guiarte en cada paso del camino!
@@ -76,7 +76,7 @@ export default function Asesorias() {
 					avanzado por tu cuenta en el proceso.
 				</p>
 				<div className="flex flex-col items-center w-full mt-6 lg:mt-16 gap-8">
-					<div className="py-5 px-4 lg:px-14 lg:py-12 bg-[url('/bg-how-1.webp')] bg-cover rounded-3xl lg:rounded-[32px] w-full flex flex-col-reverse lg:flex-row lg:items-center justify-between">
+					<div className="py-4 px-4 lg:px-14 lg:py-12 bg-[url('/bg-how-1.webp')] bg-cover rounded-3xl lg:rounded-[32px] w-full flex flex-col-reverse lg:flex-row lg:items-center justify-between">
 						<div className="flex flex-col lg:pl-8">
 							<div className="flex items-center gap-4 mt-7 lg:mt-0">
 								<svg
@@ -155,7 +155,7 @@ export default function Asesorias() {
 							</ul>
 						</div>
 						<Image
-							className="w-full lg:w-fit object-cover lg:object-none rounded-3xl lg:rounded-[32px]"
+							className="w-full lg:w-fit object-cover lg:object-none rounded-2xl lg:rounded-3xl"
 							src="/how-1.webp"
 							alt="white plane"
 							width={439}
@@ -240,7 +240,7 @@ export default function Asesorias() {
 							</ul>
 						</div>
 						<Image
-							className="w-full lg:w-fit object-cover lg:object-none rounded-3xl lg:rounded-[32px]"
+							className="w-full lg:w-fit object-cover lg:object-none rounded-2xl lg:rounded-3xl"
 							src="/how-2.webp"
 							alt="white plane"
 							width={439}
@@ -325,7 +325,7 @@ export default function Asesorias() {
 							</ul>
 						</div>
 						<Image
-							className="w-full lg:w-fit object-cover lg:object-none rounded-3xl lg:rounded-[32px]"
+							className="w-full lg:w-fit object-cover lg:object-none rounded-2xl lg:rounded-3xl"
 							src="/how-3.webp"
 							alt="white plane"
 							width={439}

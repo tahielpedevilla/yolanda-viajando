@@ -1,5 +1,4 @@
 import Link from "next/link"
-import { recoleta } from "../page"
 import ContactPlane from "../components/contactPlane"
 import { FacebookIcon, InstagramIcon, WhatsAppIcon, YouYubeIcon } from "../components/icons"
 import Passport from "../components/passport"
@@ -11,14 +10,29 @@ export default function Contact() {
 			<ContactPlane />
 			<Passport />
 			<section className="bg-[url('/bg-contact.webp')] bg-cover bg-center">
-				<div className="max-w-screen-xl px-6 w-full mx-auto py-20">
-					<div className="flex justify-between">
-						<div className="flex flex-col">
-							<h1 className="font-recoleta lg:text-[56px] text-white">
+				<div className="max-w-screen-xl px-6 w-full mx-auto pt-6 lg:pt-20 pb-12 lg:pb-40">
+					<div className="flex flex-col md:gap-6 md:flex-row justify-between">
+						<div className="flex flex-1 flex-col mb-6 md:mb-0">
+							<h1 className="font-recoleta text-[32px] lg:text-[56px] text-white">
 								¡Es tiempo de <br /> comenzar!
 							</h1>
 							<svg
-								className="-mt-2 ml-4"
+								className="lg:hidden"
+								width="179"
+								height="24"
+								viewBox="0 0 179 24"
+								fill="none"
+								xmlns="http://www.w3.org/2000/svg"
+							>
+								<path
+									fill-rule="evenodd"
+									clip-rule="evenodd"
+									d="M177.464 8.94883C142.009 2.68952 106.508 8.63555 71.2542 8.80976C47.9418 8.91393 24.5677 7.68753 1.28034 7.97377C0.582262 7.98488 0.0693186 9.35144 0.13563 11.038C0.202363 12.7245 0.822852 14.0808 1.52051 14.0697C24.8053 13.7836 48.1769 15.0101 71.4868 14.906C106.678 14.7346 142.11 8.78148 177.502 15.0335C178.204 15.1545 178.763 13.8978 178.755 12.2189C178.743 10.5401 178.162 9.08023 177.464 8.94883Z"
+									fill="#F4A952"
+								/>
+							</svg>
+							<svg
+								className="-mt-2 ml-4 hidden lg:block"
 								width="213"
 								height="13"
 								viewBox="0 0 213 13"
@@ -32,7 +46,7 @@ export default function Contact() {
 									fill="#F4A952"
 								/>
 							</svg>
-							<p className="text-white leading-relaxed mt-10 max-w-[35ch]">
+							<p className="text-white leading-relaxed mt-7 md:mt-10 max-w-[35ch]">
 								Envíame un mensaje contándome tu caso y vamos a comenzar tu plan migratorio.
 							</p>
 						</div>
@@ -40,17 +54,33 @@ export default function Contact() {
 					</div>
 				</div>
 			</section>
-			<section className="max-w-screen-xl px-6 w-full mx-auto py-20">
+			<section className="max-w-screen-xl px-6 w-full mx-auto py-6 lg:py-20">
 				<div className="flex flex-col items-center">
-					<h2 className="font-recoleta text-center lg:text-[40px] text-[#1E0E62]">
+					<h2 className="font-recoleta text-center text-2xl lg:text-[40px] text-[#1E0E62]">
 						¡Estemos en contacto!
 					</h2>
+					<svg
+						width="203"
+						height="19"
+						viewBox="0 0 203 19"
+						fill="none"
+						xmlns="http://www.w3.org/2000/svg"
+						className="lg:hidden"
+					>
+						<path
+							fill-rule="evenodd"
+							clip-rule="evenodd"
+							d="M200.977 8.92895C161.026 1.78826 120.618 6.84856 80.6812 6.14471C54.2726 5.66825 27.8384 3.86004 1.45211 3.56622C0.66105 3.55994 0.034598 4.91336 0.0536032 6.60111C0.0730859 8.28885 0.730776 9.66021 1.52135 9.6665C27.9048 9.96036 54.3361 11.7686 80.7419 12.2451C120.607 12.9503 160.939 7.88113 200.818 15.0129C201.608 15.1514 202.284 13.909 202.33 12.2302C202.372 10.5516 201.763 9.07769 200.977 8.92895Z"
+							fill="#F4A952"
+						/>
+					</svg>
 					<svg
 						width="368"
 						height="11"
 						viewBox="0 0 368 11"
 						fill="none"
 						xmlns="http://www.w3.org/2000/svg"
+						className="hidden lg:block"
 					>
 						<path
 							fillRule="evenodd"
@@ -59,30 +89,30 @@ export default function Contact() {
 							fill="#F4A952"
 						/>
 					</svg>
-					<div className="flex items-center gap-10 mt-14">
+					<div className="grid grid-cols-2 md:grid-cols-4 justify-center items-center gap-10 mt-7 lg:mt-14">
 						<Link
 							href="/"
-							className="border border-[#EBEFF6] rounded-md h-36 w-36 grid place-items-center"
+							className="border border-[#EBEFF6] rounded-2xl lg:rounded-md h-16 w-16 lg:h-36 lg:w-36 grid place-items-center"
 						>
-							<WhatsAppIcon className="text-[#482BE7] w-[90px] h-[90px]" />
+							<WhatsAppIcon className="text-[#482BE7] w-12 h-12 lg:w-[90px] lg:h-[90px]" />
 						</Link>
 						<Link
 							href="/"
-							className="border border-[#EBEFF6] rounded-md h-36 w-36 grid place-items-center"
+							className="border border-[#EBEFF6] rounded-2xl lg:rounded-md h-16 w-16 lg:h-36 lg:w-36 grid place-items-center"
 						>
-							<YouYubeIcon className="text-[#482BE7] w-[90px] h-[90px]" />
+							<YouYubeIcon className="text-[#482BE7] w-12 h-12 lg:w-[90px] lg:h-[90px]" />
 						</Link>
 						<Link
 							href="/"
-							className="border border-[#EBEFF6] rounded-md h-36 w-36 grid place-items-center"
+							className="border border-[#EBEFF6] rounded-2xl lg:rounded-md h-16 w-16 lg:h-36 lg:w-36 grid place-items-center"
 						>
-							<InstagramIcon className="text-[#482BE7] w-[90px] h-[90px]" />
+							<InstagramIcon className="text-[#482BE7] w-12 h-12 lg:w-[90px] lg:h-[90px]" />
 						</Link>
 						<Link
 							href="/"
-							className="border border-[#EBEFF6] rounded-md h-36 w-36 grid place-items-center"
+							className="border border-[#EBEFF6] rounded-2xl lg:rounded-md h-16 w-16 lg:h-36 lg:w-36 grid place-items-center"
 						>
-							<FacebookIcon className="text-[#482BE7] w-[90px] h-[90px]" />
+							<FacebookIcon className="text-[#482BE7] w-12 h-12 lg:w-[90px] lg:h-[90px]" />
 						</Link>
 					</div>
 				</div>

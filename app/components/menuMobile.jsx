@@ -23,7 +23,7 @@ export default function MenuMobile() {
 	return (
 		<>
 			<header
-				className={`absolute left-0 right-0 top-0 py-4 max-w-screen-xl px-6 flex items-center justify-between w-full mx-auto ${
+				className={`absolute lg:hidden left-0 right-0 top-0 py-4 max-w-screen-xl px-6 flex items-center justify-between w-full mx-auto ${
 					isMobileMenuOpen ? "z-[100]" : "z-0"
 				}`}
 			>
