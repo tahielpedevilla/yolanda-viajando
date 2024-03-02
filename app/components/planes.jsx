@@ -1,6 +1,5 @@
-import Link from "next/link"
-import Button from "./button"
 import { getConsultances } from "../services/contentful"
+import CustomLink from "./customLink"
 
 const consultances = await getConsultances()
 
@@ -24,6 +23,7 @@ export default function Planes() {
 		<div className="grid grid-cols-1 lg:grid-cols-3 justify-center gap-8 mt-16">
 			{consultances.map(({ fields: c }, i) => (
 				<article
+					id={c.id}
 					key={c.title}
 					className="border flex-1 h-fit border-[#E5E7EB] rounded-[32px] p-8 flex flex-col gap-6 md:gap-8 text-left hover:shadow-[24px_36px_64px_rgba(77,77,77,0.15)] transition-shadow duration-300 bg-white"
 				>
@@ -59,11 +59,14 @@ export default function Planes() {
 							</li>
 						))}
 					</ul>
-					<Link href={c.url || "#"}>
-						<Button className="flex items-center flex-row w-full" size="large" variant="primary">
-							Solicitar
-						</Button>
-					</Link>
+					<CustomLink
+						href={c.url || "#"}
+						className="flex items-center flex-row w-full"
+						size="large"
+						variant="primary"
+					>
+						Solicitar
+					</CustomLink>
 				</article>
 			))}
 		</div>

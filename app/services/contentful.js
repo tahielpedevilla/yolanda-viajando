@@ -3,7 +3,7 @@ import cfclient from "@/contentful_config"
 export async function getConsultancesBasicInfo() {
 	const { items } = await cfclient.getEntries({
 		content_type: "consultancies",
-		select: "fields.description,fields.title,fields.iconAlias,fields.order",
+		select: "fields.description,fields.title,fields.iconAlias,fields.order,fields.id",
 		order: "fields.order",
 		limit: 3,
 	})

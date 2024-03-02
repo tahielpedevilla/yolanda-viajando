@@ -6,6 +6,7 @@ import YouTubeCard from "./components/youtubeCard"
 import TestimonialCard from "./components/testimonialCard"
 import AsesoriaCard from "./components/asesoriaCard"
 import TestimonialSwiper from "./components/testimonialSwiper"
+import CustomLink from "./components/customLink"
 
 const consultances = await getConsultancesBasicInfo()
 const latestArticles = await getLatestArticles(6)
@@ -110,9 +111,14 @@ export default function Home() {
 						lograr tu sueño de estudiar y vivir en España. Comienza a escribir un nuevo capítulo de
 						tu vida en Europa ¡Agenda tu asesoría hoy!
 					</p>
-					<Button className="md:max-w-xs mt-7 md:mt-10" variant="primary" size="large">
+					<CustomLink
+						href="/asesorias"
+						className="md:max-w-xs mt-7 md:mt-10"
+						variant="primary"
+						size="large"
+					>
 						Quiero una asesoría
-					</Button>
+					</CustomLink>
 				</div>
 				<div className="flex flex-1">
 					<Image src="/hero-home.webp" alt="yolanda viajando" width={510} height={411} />
@@ -134,6 +140,7 @@ export default function Home() {
 							name={consultance.title}
 							description={consultance.description}
 							iconAlias={consultance.iconAlias}
+							id={consultance.id}
 						/>
 					))}
 				</div>

@@ -56,7 +56,7 @@ export default function Asesorias() {
 					</div>
 				</div>
 			</section>
-			<section className="max-w-screen-xl text-center px-6 flex flex-col w-full mx-auto py-6 md:py-20 items-center">
+			<section className="max-w-screen-xl scroll-mt-20 text-center px-6 flex flex-col w-full mx-auto py-6 md:py-20 items-center">
 				<h2 className="font-recoleta text-2xl lg:text-[40px] text-[#1E0E62]">
 					Asesorías personalizadas
 				</h2>
