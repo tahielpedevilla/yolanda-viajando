@@ -166,7 +166,7 @@ export default function Home() {
               key={video.id}
               title={video.snippet.title}
               img={video.snippet.thumbnails.high.url}
-              href={video.href}
+              id={video.id.videoId}
             />
           ))}
         </div>
