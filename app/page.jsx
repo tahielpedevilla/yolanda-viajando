@@ -3,74 +3,62 @@ import Image from "next/image";
 import {
   getConsultancesBasicInfo,
   getLatestArticles,
+  getLatestTestimonials,
 } from "./services/contentful";
 import Button from "./components/button";
 import BlogCard from "./components/blogCard";
 import YouTubeCard from "./components/youtubeCard";
 import TestimonialCard from "./components/testimonialCard";
 import AsesoriaCard from "./components/asesoriaCard";
+import { getLatestVideos } from "./services/youtube";
+import MoreTestimonials from "./components/moreTestimonials";
 
 export const recoleta = localFont({ src: "./recoleta-bold.ttf" });
 
 const consultances = await getConsultancesBasicInfo();
 const latestArticles = await getLatestArticles(6);
 
-const testimonials = [
-  {
-    name: "Iva Ryan",
-    description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, illo cupiditate! Debitis, sunt provident!",
-    country: "🇨🇴 Colombia",
-  },
-  {
-    name: "Iva Ryan",
-    description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, illo cupiditate! Debitis, sunt provident!",
-    country: "🇨🇴 Colombia",
-  },
-  {
-    name: "Iva Ryan",
-    description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, illo cupiditate! Debitis, sunt provident!",
-    country: "🇨🇴 Colombia",
-  },
-  {
-    name: "Iva Ryan",
-    description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, illo cupiditate! Debitis, sunt provident!",
-    country: "🇨🇴 Colombia",
-  },
-  {
-    name: "Iva Ryan",
-    description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, illo cupiditate! Debitis, sunt provident!",
-    country: "🇨🇴 Colombia",
-  },
-  {
-    name: "Iva Ryan",
-    description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, illo cupiditate! Debitis, sunt provident!",
-    country: "🇨🇴 Colombia",
-  },
-];
+// const testimonials = [
+//   {
+//     name: "Iva Ryan",
+//     description:
+//       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, illo cupiditate! Debitis, sunt provident!",
+//     country: "🇨🇴 Colombia",
+//   },
+//   {
+//     name: "Iva Ryan",
+//     description:
+//       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, illo cupiditate! Debitis, sunt provident!",
+//     country: "🇨🇴 Colombia",
+//   },
+//   {
+//     name: "Iva Ryan",
+//     description:
+//       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, illo cupiditate! Debitis, sunt provident!",
+//     country: "🇨🇴 Colombia",
+//   },
+//   {
+//     name: "Iva Ryan",
+//     description:
+//       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, illo cupiditate! Debitis, sunt provident!",
+//     country: "🇨🇴 Colombia",
+//   },
+//   {
+//     name: "Iva Ryan",
+//     description:
+//       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, illo cupiditate! Debitis, sunt provident!",
+//     country: "🇨🇴 Colombia",
+//   },
+//   {
+//     name: "Iva Ryan",
+//     description:
+//       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, illo cupiditate! Debitis, sunt provident!",
+//     country: "🇨🇴 Colombia",
+//   },
+// ];
 
-const latestYTVideos = [
-  {
-    title: "Medios económicos, todo lo que debes saber todo lo que debes saber",
-    href: "#",
-    img: "/banner-video-1.png",
-  },
-  {
-    title: "Medios económicos, todo lo que debes saber todo lo que debes saber",
-    href: "#",
-    img: "/banner-video-2.png",
-  },
-  {
-    title: "Medios económicos, todo lo que debes saber todo lo que debes saber",
-    href: "#",
-    img: "/banner-video-3.png",
-  },
-];
+const testimonials = await getLatestTestimonials(3);
+const latestYTVideos = await getLatestVideos();
 
 export default function Home() {
   return (
@@ -158,17 +146,14 @@ export default function Home() {
           <div className="mt-12 grid grid-cols-3 gap-6">
             {testimonials.map((testimonial) => (
               <TestimonialCard
-                key={testimonial.name}
-                name={testimonial.name}
-                description={testimonial.description}
-                country={testimonial.country}
-                avatarImg={testimonial.avatarImg}
+                key={testimonial.sys.id}
+                author={testimonial.fields.author}
+                testimonial={testimonial.fields.testimonial}
+                country={testimonial.fields.country}
               />
             ))}
           </div>
-          <Button variant="link" size="default" className="mt-14">
-            Ver más
-          </Button>
+          <MoreTestimonials />
         </div>
       </section>
       <section className="max-w-screen-xl px-6 flex flex-col justify-center w-full mx-auto py-20">
@@ -178,14 +163,15 @@ export default function Home() {
           Lo último en YouTube
         </h2>
         <div className="mt-12 grid grid-cols-3 gap-6">
-          {latestYTVideos.map((video) => (
-            <YouTubeCard
-              title={video.title}
-              img={video.img}
-              href={video.href}
-              key={video.title}
-            />
-          ))}
+          {latestYTVideos.length &&
+            latestYTVideos.map((video) => (
+              <YouTubeCard
+                title={video?.snippet?.title}
+                img={video?.snippet?.thumbnails?.medium?.url}
+                href={video.href}
+                key={video.etag}
+              />
+            ))}
         </div>
       </section>
       <section className="max-w-screen-xl px-6 flex flex-col justify-center w-full mx-auto py-20">
