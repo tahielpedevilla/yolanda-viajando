@@ -139,11 +139,10 @@ export default function Home() {
           <div className="mt-12 hidden md:grid grid-cols-2 lg:grid-cols-3 gap-6">
             {testimonials.map((testimonial) => (
               <TestimonialCard
-                key={testimonial.name}
-                name={testimonial.name}
-                description={testimonial.description}
-                country={testimonial.country}
-                avatarImg={testimonial.avatarImg}
+                key={testimonial.sys.id}
+                author={testimonial.fields.author}
+                testimonial={testimonial.fields.testimonial}
+                country={testimonial.fields.country}
               />
             ))}
           </div>
@@ -162,14 +161,15 @@ export default function Home() {
           Lo último en YouTube
         </h2>
         <div className="mt-6 md:mt-12 grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6">
-          {latestYTVideos.map((video) => (
-            <YouTubeCard
-              title={video.title}
-              img={video.img}
-              href={video.href}
-              key={video.title}
-            />
-          ))}
+          {latestYTVideos.length &&
+            latestYTVideos.map((video) => (
+              <YouTubeCard
+                title={video.title}
+                img={video.img}
+                href={video.href}
+                key={video.title}
+              />
+            ))}
         </div>
       </section>
       <section className="max-w-screen-xl px-6 flex flex-col justify-center w-full mx-auto py-6 md:py-20">
