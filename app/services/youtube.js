@@ -9,5 +9,5 @@ export async function getLatestVideos() {
 
   const json = await response.json();
 
-  return json;
+  return json.items;
 }

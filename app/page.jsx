@@ -161,15 +161,14 @@ export default function Home() {
           Lo último en YouTube
         </h2>
         <div className="mt-6 md:mt-12 grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6">
-          {latestYTVideos.length &&
-            latestYTVideos.map((video) => (
-              <YouTubeCard
-                title={video.title}
-                img={video.img}
-                href={video.href}
-                key={video.title}
-              />
-            ))}
+          {latestYTVideos.map((video) => (
+            <YouTubeCard
+              key={video.id}
+              title={video.snippet.title}
+              img={video.snippet.thumbnails.high.url}
+              href={video.href}
+            />
+          ))}
         </div>
       </section>
       <section className="max-w-screen-xl px-6 flex flex-col justify-center w-full mx-auto py-6 md:py-20">
