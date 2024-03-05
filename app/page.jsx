@@ -165,7 +165,7 @@ export default function Home() {
             <YouTubeCard
               key={video.id}
               title={video.snippet.title}
-              img={video.snippet.thumbnails.high.url}
+              img={video.snippet.thumbnails.medium.url}
               id={video.id.videoId}
             />
           ))}

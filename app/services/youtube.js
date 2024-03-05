@@ -17,7 +17,7 @@ export async function getLatestVideos() {
 
     const filtered = [];
 
-    for (let i = 0; filtered.length < 3; ) {
+    for (let i = 0; filtered.length < 3; i++) {
       const isShort = await is_short(items[i].id.videoId);
 
       if (!isShort) {
