@@ -30,18 +30,34 @@ export default function Footer() {
 						</ul>
 					</nav>
 					<div className="flex items-center gap-4 mt-4">
-						<Link href="/" className="border border-[#EBEFF6] rounded-md p-1">
+						<a
+							href="https://wa.me/34645469383"
+							target="_blank"
+							className="border border-[#EBEFF6] rounded-md p-1"
+						>
 							<WhatsAppIcon className="text-[#482BE7]" />
-						</Link>
-						<Link href="/" className="border border-[#EBEFF6] rounded-md p-1">
+						</a>
+						<a
+							href="https://www.youtube.com/@yolandaviajando"
+							target="_blank"
+							className="border border-[#EBEFF6] rounded-md p-1"
+						>
 							<YouYubeIcon className="text-[#482BE7]" />
-						</Link>
-						<Link href="/" className="border border-[#EBEFF6] rounded-md p-1">
+						</a>
+						<a
+							href="https://www.instagram.com/yolandaviajando"
+							target="_blank"
+							className="border border-[#EBEFF6] rounded-md p-1"
+						>
 							<InstagramIcon className="text-[#482BE7]" />
-						</Link>
-						<Link href="/" className="border border-[#EBEFF6] rounded-md p-1">
+						</a>
+						<a
+							href="https://www.facebook.com/yolandaviajando"
+							target="_blank"
+							className="border border-[#EBEFF6] rounded-md p-1"
+						>
 							<FacebookIcon className="text-[#482BE7]" />
-						</Link>
+						</a>
 					</div>
 				</div>
 				<div className="flex flex-col">

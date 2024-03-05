@@ -90,30 +90,34 @@ export default function Contact() {
 						/>
 					</svg>
 					<div className="grid grid-cols-2 md:grid-cols-4 justify-center items-center gap-10 mt-7 lg:mt-14">
-						<Link
-							href="/"
+						<a
+							href="https://wa.me/34645469383"
+							target="_blank"
 							className="border border-[#EBEFF6] rounded-2xl lg:rounded-md h-16 w-16 lg:h-36 lg:w-36 grid place-items-center"
 						>
 							<WhatsAppIcon className="text-[#482BE7] w-12 h-12 lg:w-[90px] lg:h-[90px]" />
-						</Link>
-						<Link
-							href="/"
+						</a>
+						<a
+							href="https://www.youtube.com/@yolandaviajando"
+							target="_blank"
 							className="border border-[#EBEFF6] rounded-2xl lg:rounded-md h-16 w-16 lg:h-36 lg:w-36 grid place-items-center"
 						>
 							<YouYubeIcon className="text-[#482BE7] w-12 h-12 lg:w-[90px] lg:h-[90px]" />
-						</Link>
-						<Link
-							href="/"
+						</a>
+						<a
+							href="https://www.instagram.com/yolandaviajando"
+							target="_blank"
 							className="border border-[#EBEFF6] rounded-2xl lg:rounded-md h-16 w-16 lg:h-36 lg:w-36 grid place-items-center"
 						>
 							<InstagramIcon className="text-[#482BE7] w-12 h-12 lg:w-[90px] lg:h-[90px]" />
-						</Link>
-						<Link
-							href="/"
+						</a>
+						<a
+							href="https://www.facebook.com/yolandaviajando"
+							target="_blank"
 							className="border border-[#EBEFF6] rounded-2xl lg:rounded-md h-16 w-16 lg:h-36 lg:w-36 grid place-items-center"
 						>
 							<FacebookIcon className="text-[#482BE7] w-12 h-12 lg:w-[90px] lg:h-[90px]" />
-						</Link>
+						</a>
 					</div>
 				</div>
 			</section>
