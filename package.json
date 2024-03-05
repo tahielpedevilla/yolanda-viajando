@@ -9,6 +9,7 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "@contentful/rich-text-react-renderer": "^15.19.4",
     "@getbrevo/brevo": "^2.0.0-beta.4",
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.0.0",
@@ -16,6 +17,7 @@
     "next": "14.0.4",
     "react": "^18",
     "react-dom": "^18",
+    "swiper": "^11.0.6",
     "tailwind-merge": "^2.1.0"
   },
   "devDependencies": {

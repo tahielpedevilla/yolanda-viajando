@@ -24,14 +24,29 @@ const latestYTVideos = [
 export default function SobreMi() {
 	return (
 		<main>
-			<section className="max-w-screen-xl gap-12 px-6 w-full mx-auto py-20">
-				<div className="flex items-center justify-between">
+			<section className="max-w-screen-xl gap-12 px-6 w-full mx-auto py-6 md:py-20">
+				<div className="flex flex-col md:gap-8 md:flex-row items-center justify-between">
 					<div className="flex flex-col flex-1">
-						<h1 className={`${recoleta.className} lg:text-[56px] text-[#3E376C]`}>
+						<h1 className="font-recoleta text-[32px] lg:text-[56px] text-[#1E0E62]">
 							¡Hola, soy Yolanda!
 						</h1>
 						<svg
-							className="ml-12"
+							className="md:hidden"
+							width="259"
+							height="21"
+							viewBox="0 0 259 21"
+							fill="none"
+							xmlns="http://www.w3.org/2000/svg"
+						>
+							<path
+								fillRule="evenodd"
+								clipRule="evenodd"
+								d="M256.622 9.51633C205.639 2.57167 154.014 7.83131 103.018 7.32398C69.296 6.97746 35.5483 5.2992 1.85447 5.13524C0.844318 5.13286 0.0376766 6.48948 0.0536389 8.17728C0.070211 9.86507 0.903332 11.2333 1.91287 11.2357C35.6031 11.3997 69.3471 13.0781 103.065 13.4246C153.97 13.9336 205.498 8.66551 256.389 15.6016C257.397 15.7362 258.266 14.4904 258.333 12.8113C258.395 11.1323 257.625 9.66122 256.622 9.51633Z"
+								fill="#F4A952"
+							/>
+						</svg>
+						<svg
+							className="lg:ml-12 hidden md:block"
 							xmlns="http://www.w3.org/2000/svg"
 							width="405"
 							height="10"
@@ -39,13 +54,13 @@ export default function SobreMi() {
 							fill="none"
 						>
 							<path
-								fill-rule="evenodd"
-								clip-rule="evenodd"
+								fillRule="evenodd"
+								clipRule="evenodd"
 								d="M401.726 3.09556C322.135 -3.34073 241.417 2.43588 161.739 2.43819C109.053 2.42868 56.3383 1.08745 3.69288 1.26026C2.11453 1.26796 0.840583 2.63289 0.848653 4.32083C0.857677 6.00876 2.14576 7.36892 3.72316 7.36122C56.3629 7.18853 109.071 8.52986 161.753 8.53947C241.287 8.53969 321.853 2.7556 401.301 9.18427C402.876 9.30883 404.245 8.05406 404.368 6.37397C404.481 4.69405 403.292 3.23045 401.726 3.09556Z"
 								fill="#F4A952"
 							/>
 						</svg>
-						<p className="text-[#454F5F] leading-relaxed mt-10 max-w-lg">
+						<p className="text-[#454F5F] leading-relaxed mt-5 lg:mt-10 lg:max-w-lg">
 							Hace tres años emigré a España con el objetivo de estudiar, mejorar mi calidad de vida
 							y explorar Europa. Al compartir mi proceso de visa muchas personas comenzaron a
 							consultarme y esa ha sido la mayor motivación para construir este proyecto: ayudar a
@@ -58,55 +73,19 @@ export default function SobreMi() {
 							experiencia para que no cometas ningún error. ¿Estás listo para dar el primer paso
 							hacia tu futuro en España?
 						</p>
-						<Button className="lg:max-w-xs mt-10" variant="primary" size="large">
+						<Button className="lg:max-w-xs mt-11" variant="primary" size="large">
 							Quiero una asesoría
 						</Button>
 					</div>
-					<div className="flex flex-1 justify-end relative">
-						<svg
-							xmlns="http://www.w3.org/2000/svg"
-							width="135"
-							height="106"
-							viewBox="0 0 135 106"
-							fill="none"
-							className="absolute -top-8 left-40"
-						>
-							<path
-								d="M17.6379 72.3704C17.8727 58.9267 27.1075 44.9268 35.6366 34.9697C37.5447 32.7422 57.188 14.4158 60.1987 18.1155C66.9754 26.4431 56.8156 46.7856 53.892 54.72C51.2324 61.9378 48.5607 69.1346 45.4696 76.1853C44.6164 78.1314 41.7831 82.1137 42.9085 84.5278C51.3938 102.728 79.6061 55.2594 82.0251 51.9941C91.6436 39.0104 103.106 28.035 117.833 21.169"
-								stroke="#F4A952"
-								strokeWidth="34"
-								strokeLinecap="round"
-							/>
-						</svg>
-						<Image
-							src="/hero-sobre-mi.png"
-							alt="yolanda viajando"
-							width={385}
-							height={567}
-							className="rounded-[50px]"
-						/>
-						<svg
-							xmlns="http://www.w3.org/2000/svg"
-							width="133"
-							height="127"
-							viewBox="0 0 133 127"
-							fill="none"
-							className="absolute -bottom-8 -right-16"
-						>
-							<path
-								d="M24.9138 51.1158C41.1207 40.3112 91.4083 10.8479 76.0331 22.8063C68.9496 28.3157 62.9866 39.9484 57.3705 46.9686C45.4294 61.895 36.4125 78.1031 26.8973 94.5717C24.798 98.205 22.8895 101.822 20.8567 105.481C19.5925 107.756 19.7905 106.727 21.037 105.481C24.9739 101.544 32.4812 99.6695 37.5359 98.178C62.3934 90.843 87.3819 83.6753 112.547 77.4418"
-								stroke="#F4A952"
-								strokeWidth="40"
-								strokeLinecap="round"
-							/>
-						</svg>
+					<div className="flex flex-1 justify-end mt-8">
+						<Image src="/hero-sobre-mi.webp" alt="yolanda viajando" width={460} height={614} />
 					</div>
 				</div>
 				<div className="mt-20">
-					<h2 className={`${recoleta.className} text-center lg:text-[40px] text-[#1E0E62]`}>
+					<h2 className="font-recoleta text-2xl text-center lg:text-[40px] text-[#1E0E62]">
 						Lo último en YouTube
 					</h2>
-					<div className="mt-12 grid grid-cols-3 gap-6">
+					<div className="mt-6 md:mt-12 grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6">
 						{latestYTVideos.map((video) => (
 							<YouTubeCard
 								title={video.title}
