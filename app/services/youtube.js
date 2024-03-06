@@ -5,9 +5,6 @@ export async function getLatestVideos() {
     const apiKey = process.env.YOUTUBE_API_KEY;
     const channelId = process.env.YOUTUBE_CHANNEL_ID;
 
-    const accessToken =
-      "Bearer ya29.a0Ad52N3-AN7MmVIimS9HWja1NMWI9iESg2PEOxVEais3OD_gQCCLrBxcZHW5_b7gNT0e9xQlewanqqlhAhNSI87ymaRwEXBbWhYgJAg-20aa7Dh_Hv5uYHSzqsCsOCT23NsEQ7QITlaqberZ3ig6eiqDRfoF__FHwrRPbaCgYKAbQSARMSFQHGX2MiF_MQ9pgx-nSM_OHKDIVOmg0171";
-
     const response = await fetch(
       `https://youtube.googleapis.com/youtube/v3/search?part=snippet&&maxResults=25&type=video&order=date&key=${apiKey}&channelId=${channelId}`
     );
