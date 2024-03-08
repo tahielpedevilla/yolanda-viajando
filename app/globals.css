@@ -29,3 +29,25 @@ body {
 .swiper-pagination-bullet-active {
   background-color: #FFFFFF !important;
 }
+
+.outline-pulse {
+  animation: outline-pulse 5s ease-in-out forwards;
+}
+
+@keyframes outline-pulse {
+  0% {
+    outline: 0px solid transparent;
+  }
+
+  20% {
+    outline: 3px solid rgba(72, 43, 231, 30%);
+  }
+
+  80% {
+    outline: 3px solid rgba(72, 43, 231, 30%);
+  }
+
+  100% {
+    outline: 0px solid transparent;
+  }
+}

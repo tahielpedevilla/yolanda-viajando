@@ -1,7 +1,6 @@
 import Image from "next/image"
-import { recoleta } from "../page"
-import Button from "../components/button"
 import Planes from "../components/planes"
+import CustomLink from "../components/customLink"
 
 export default function Asesorias() {
 	return (
@@ -47,16 +46,21 @@ export default function Asesorias() {
 							proceso? Estoy aquí para que tomes decisiones estratégicas, con mi asesoría podrás
 							migrar de la manera correcta. ¡Estoy aquí para guiarte en cada paso del camino!
 						</p>
-						<Button className="lg:max-w-xs mt-7 md:mt-10" variant="secondary" size="large">
-							Quiero una asesoría
-						</Button>
+						<CustomLink
+							href="#asesoria-basica"
+							className="lg:max-w-xs mt-7 md:mt-10"
+							variant="secondary"
+							size="large"
+						>
+							Ver paquetes una asesoría
+						</CustomLink>
 					</div>
 					<div className="flex flex-1">
 						<Image src="/hero-asesorias.webp" alt="yolanda viajando" width={510} height={411} />
 					</div>
 				</div>
 			</section>
-			<section className="max-w-screen-xl scroll-mt-20 text-center px-6 flex flex-col w-full mx-auto py-6 md:py-20 items-center">
+			<section className="max-w-screen-xl text-center px-6 flex flex-col w-full mx-auto py-6 md:py-20 items-center">
 				<h2 className="font-recoleta text-2xl lg:text-[40px] text-[#1E0E62]">
 					Asesorías personalizadas
 				</h2>

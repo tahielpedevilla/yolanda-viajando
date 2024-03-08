@@ -1,5 +1,3 @@
-import Link from "next/link"
-import Button from "../components/button"
 import { CalendarIcon, HeadphonesIcon, MsgIcon } from "./icons"
 import CustomLink from "./customLink"
 
@@ -19,7 +17,7 @@ export default function AsesoriaCard({ name, description, iconAlias, id }) {
 				withArrow
 				size="default"
 				variant="tertiary"
-				href={`/asesorias/#${id}`}
+				href={`/asesorias#${id}`}
 				className="mt-auto w-full flex items-center flex-row whitespace-nowrap"
 			>
 				Ver más
