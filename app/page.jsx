@@ -12,6 +12,7 @@ import AsesoriaCard from "./components/asesoriaCard";
 import TestimonialSwiper from "./components/testimonialSwiper";
 import CustomLink from "./components/customLink";
 import { getLatestVideos } from "./services/youtube";
+import MoreTestimonials from "./components/moreTestimonials";
 
 const consultances = await getConsultancesBasicInfo();
 const latestArticles = await getLatestArticles(6);
@@ -146,14 +147,8 @@ export default function Home() {
               />
             ))}
           </div>
-          <Button
-            variant="link"
-            size="default"
-            className="mt-14 hidden md:block"
-          >
-            Ver más
-          </Button>
-          <TestimonialSwiper />
+          <MoreTestimonials />
+          <TestimonialSwiper testimonials={testimonials} />
         </div>
       </section>
       <section className="max-w-screen-xl px-6 flex flex-col justify-center w-full mx-auto py-6 md:py-20">

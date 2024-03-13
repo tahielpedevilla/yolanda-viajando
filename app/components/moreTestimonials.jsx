@@ -26,7 +26,7 @@ export default function MoreTestimonials() {
   };
 
   return (
-    <div className="flex justify-center flex-col">
+    <div className=" hidden md:flex justify-center flex-col">
       <div className="mt-12 grid grid-cols-3 gap-6">
         {testimonials.map((testimonial) => (
           <TestimonialCard
