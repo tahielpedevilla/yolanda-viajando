@@ -21,7 +21,7 @@ export default function Asesorias() {
 						>
 							<path
 								fill-rule="evenodd"
-								clip-rule="evenodd"
+								clipRule="evenodd"
 								d="M120.536 8.91891C96.5317 1.49485 72.3409 6.26698 48.3913 5.27904C32.5544 4.61472 16.6926 2.61864 0.87044 2.1371C0.396111 2.12519 0.0301474 3.47399 0.0535516 5.16166C0.077242 6.84932 0.481324 8.22519 0.955367 8.2371C16.7759 8.71867 32.6359 10.7148 48.4711 11.3791C72.3777 12.3678 96.5226 7.58633 120.483 15.001C120.958 15.1451 121.354 13.9076 121.37 12.2294C121.383 10.5513 121.008 9.07323 120.536 8.91891Z"
 								fill="#F4A952"
 							/>
@@ -52,7 +52,7 @@ export default function Asesorias() {
 							variant="secondary"
 							size="large"
 						>
-							Ver paquetes una asesoría
+							Ver paquetes
 						</CustomLink>
 					</div>
 					<div className="flex flex-1">
