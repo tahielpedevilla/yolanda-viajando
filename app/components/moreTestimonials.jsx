@@ -12,7 +12,7 @@ export default function MoreTestimonials() {
   const [showButton, setShowButton] = useState(true);
   const limit = 3;
 
-  const onClick = () => {
+  const onClickVerMas = () => {
     setLoading(true);
 
     getMoreTestimonials(limit, page * limit).then(({ items, total }) => {
@@ -26,11 +26,11 @@ export default function MoreTestimonials() {
   };
 
   return (
-    <div className=" hidden md:flex justify-center flex-col">
+    <div className="hidden md:flex justify-center flex-col w-full">
       <div className="mt-12 grid grid-cols-3 gap-6">
-        {testimonials.map((testimonial) => (
+        {testimonials.map((testimonial, index) => (
           <TestimonialCard
-            key={testimonial.sys.id}
+            key={index}
             author={testimonial.fields.author}
             testimonial={testimonial.fields.testimonial}
             country={testimonial.fields.country}
@@ -40,7 +40,7 @@ export default function MoreTestimonials() {
       {showButton && (
         <Button
           disabled={loading}
-          onClick={onClick}
+          onClick={onClickVerMas}
           variant="link"
           size="default"
           className="mt-14"

@@ -4,7 +4,6 @@ import {
   getLatestArticles,
   getLatestTestimonials,
 } from "./services/contentful";
-import Button from "./components/button";
 import BlogCard from "./components/blogCard";
 import YouTubeCard from "./components/youtubeCard";
 import TestimonialCard from "./components/testimonialCard";
