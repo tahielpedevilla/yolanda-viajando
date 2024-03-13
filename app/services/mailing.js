@@ -38,7 +38,7 @@ export async function subscribeToNewsletter(email) {
   });
 
   const json = await response.json();
-  console.log(json);
+
   if (!json.id) {
     return false;
   }
