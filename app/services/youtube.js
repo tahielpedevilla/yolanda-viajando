@@ -5,12 +5,11 @@ export async function getLatestVideos() {
     const apiKey = process.env.YOUTUBE_API_KEY;
     const channelId = process.env.YOUTUBE_CHANNEL_ID;
 
-    const response = await fetch(
+    const response = await axios.get(
       `https://youtube.googleapis.com/youtube/v3/search?part=snippet&&maxResults=25&type=video&order=date&key=${apiKey}&channelId=${channelId}`
     );
 
-    const json = await response.json();
-    const { items } = json;
+    const { items } = response.data;
 
     const filtered = [];
 

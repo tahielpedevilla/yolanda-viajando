@@ -9,7 +9,7 @@ const latestYTVideos = await getLatestVideos();
 export default function SobreMi() {
   return (
     <main>
-      <div>{JSON.stringify(latestYTVideos)}</div>
+      <div>{latestYTVideos.toString()}</div>
       <section className="max-w-screen-xl gap-12 px-6 w-full mx-auto py-6 md:py-20">
         <div className="flex flex-col md:gap-8 md:flex-row items-center justify-between">
           <div className="flex flex-col flex-1">
