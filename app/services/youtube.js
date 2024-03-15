@@ -1,3 +1,5 @@
+import axios from "axios";
+
 export async function getLatestVideos() {
   try {
     const apiKey = process.env.YOUTUBE_API_KEY;
