@@ -7,7 +7,9 @@ export async function getLatestVideos() {
       `https://youtube.googleapis.com/youtube/v3/search?part=snippet&&maxResults=25&type=video&order=date&key=${apiKey}&channelId=${channelId}`
     );
 
-    const { items } = response.data;
+    const json = response.json();
+
+    const { items } = json;
 
     const filtered = [];
 
