@@ -3,6 +3,7 @@
 import { forwardRef } from "react"
 import { cva } from "class-variance-authority"
 import { twMerge } from "tailwind-merge"
+import Link from "next/link"
 import clsx from "clsx"
 
 const variants = cva(
@@ -102,39 +103,15 @@ const variants = cva(
 	},
 )
 
-const loading = cva(["absolute", "inline-flex", "items-center"], {
-	variants: {
-		variant: {
-			primary: ["border-white"],
-			secondary: ["border-gray-950"],
-			destructive: ["border-white"],
-			ghost: ["border-gray-950"],
-			link: ["border-indigo-500"],
-		},
-	},
-})
-
-const Loading = ({ variant }) => (
-	<div className={loading({ variant })}>
-		<div className="w-4 h-4 rounded-full border-2 border-b-transparent animate-spin border-[inherit]" />
-	</div>
-)
-
 const CustomLink = forwardRef(
-	({ className, children, variant, size, loading, href, withArrow, ...rest }, ref) => (
+	({ className, children, variant, size, href, withArrow, ...rest }, ref) => (
 		<a
 			href={href}
 			ref={ref}
 			className={twMerge(clsx(variants({ variant, size, className })))}
 			{...rest}
 		>
-			{loading && <Loading variant={variant} />}
-			<span
-				className={clsx("transition flex items-center gap-4", {
-					"opacity-0": loading,
-					"opacity-100": !loading,
-				})}
-			>
+			<span className={clsx("transition flex items-center gap-4")}>
 				{children}
 				{withArrow && <Arrow />}
 			</span>

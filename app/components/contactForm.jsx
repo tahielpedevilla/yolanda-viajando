@@ -80,7 +80,7 @@ export default function ContactForm() {
 							<input
 								type="text"
 								placeholder="Ingresa tu nombre"
-								className="mt-2 rounded-2xl h-14 placeholder:text-[#95A1B2] text-[#22272F]"
+								className="mt-2 rounded-2xl h-14 focus:border-[#5D53A2] focus:ring-[#5D53A2] placeholder:text-[#95A1B2] text-[#22272F]"
 								value={formData.firstName}
 								onChange={(e) =>
 									setFormData((formData) => ({
@@ -95,7 +95,7 @@ export default function ContactForm() {
 							<input
 								type="text"
 								placeholder="Ingresa tu apellido"
-								className="mt-2 rounded-2xl h-14 placeholder:text-[#95A1B2] text-[#22272F]"
+								className="mt-2 rounded-2xl h-14 focus:border-[#5D53A2] focus:ring-[#5D53A2] placeholder:text-[#95A1B2] text-[#22272F]"
 								value={formData.lastName}
 								onChange={(e) =>
 									setFormData((formData) => ({
@@ -111,7 +111,7 @@ export default function ContactForm() {
 						<input
 							type="email"
 							placeholder="Ingresa tu email"
-							className="mt-2 rounded-2xl h-14 placeholder:text-[#95A1B2] text-[#22272F]"
+							className="mt-2 rounded-2xl h-14 focus:border-[#5D53A2] focus:ring-[#5D53A2] placeholder:text-[#95A1B2] text-[#22272F]"
 							value={formData.email}
 							required
 							onChange={(e) =>
@@ -128,7 +128,7 @@ export default function ContactForm() {
 							<input
 								type="text"
 								placeholder="Ingresa tu nacionalidad"
-								className="mt-2 rounded-2xl h-14 placeholder:text-[#95A1B2] text-[#22272F]"
+								className="mt-2 rounded-2xl h-14 focus:border-[#5D53A2] focus:ring-[#5D53A2] placeholder:text-[#95A1B2] text-[#22272F]"
 								value={formData.nacionality}
 								onChange={(e) =>
 									setFormData((formData) => ({
@@ -143,7 +143,7 @@ export default function ContactForm() {
 							<input
 								type="text"
 								placeholder="Ingresa tu telefono"
-								className="mt-2 rounded-2xl h-14 placeholder:text-[#95A1B2] text-[#22272F]"
+								className="mt-2 rounded-2xl h-14 focus:border-[#5D53A2] focus:ring-[#5D53A2] placeholder:text-[#95A1B2] text-[#22272F]"
 								value={formData.phone}
 								onChange={(e) =>
 									setFormData((formData) => ({
@@ -157,7 +157,7 @@ export default function ContactForm() {
 					<label className="flex flex-col w-full text-[#D8D8D8] uppercase text-xs font-medium">
 						Consulta
 						<textarea
-							className="placeholder:text-[#95A1B2] text-[#22272F] mt-2 rounded-2xl h-32 resize-none"
+							className="placeholder:text-[#95A1B2] focus:border-[#5D53A2] focus:ring-[#5D53A2] text-[#22272F] mt-2 rounded-2xl h-32 resize-none"
 							value={formData.description}
 							placeholder="Ingresa tu consulta aqui..."
 							onChange={(e) =>
