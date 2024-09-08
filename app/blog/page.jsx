@@ -49,7 +49,7 @@ export default function Blog() {
 					{articles.map(({ fields: article }) => (
 						<BlogCard
 							title={article.title}
-							label={article.tags[0]}
+							label={article.tags?.[0] || ""}
 							img={`https:${article.thumbnail.fields.file.url}`}
 							href={`/blog/${article.url}`}
 							date={article.date}
