@@ -1,13 +1,13 @@
 import Image from "next/image"
-import Button from "../components/button"
-import { recoleta } from "../page"
 import YouTubeCard from "../components/youtubeCard"
 import { getLatestVideos } from "../services/youtube"
 import CustomLink from "../components/customLink"
+import { unstable_noStore as noStore } from 'next/cache';
 
-const latestYTVideos = await getLatestVideos()
+export default async function SobreMi() {
+	noStore()
+	const latestYTVideos = await getLatestVideos()
 
-export default function SobreMi() {
 	return (
 		<main>
 			<section className="max-w-screen-xl gap-12 px-6 w-full mx-auto py-6 md:py-20">

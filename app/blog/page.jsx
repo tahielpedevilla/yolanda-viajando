@@ -1,10 +1,11 @@
 import BlogCard from "../components/blogCard"
-import { recoleta } from "../page"
 import { getLatestArticles } from "../services/contentful"
+import { unstable_noStore as noStore } from 'next/cache';
 
-const articles = await getLatestArticles()
+export default async function Blog() {
+	noStore()
+	const articles = await getLatestArticles()
 
-export default function Blog() {
 	return (
 		<main>
 			<section className="max-w-screen-xl gap-12 px-6 w-full mx-auto py-6 lg:py-20">

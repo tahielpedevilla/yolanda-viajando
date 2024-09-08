@@ -1,6 +1,3 @@
-const SibApiV3Sdk = require("@getbrevo/brevo")
-import brevoService from "@/app/_config/brevoEmail"
-
 export async function POST(request) {
 	try {
 		const { email } = await request.json()

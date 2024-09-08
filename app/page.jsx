@@ -12,13 +12,17 @@ import TestimonialSwiper from "./components/testimonialSwiper";
 import CustomLink from "./components/customLink";
 import { getLatestVideos } from "./services/youtube";
 import MoreTestimonials from "./components/moreTestimonials";
+import { unstable_noStore as noStore } from 'next/cache';
 
-const consultances = await getConsultancesBasicInfo();
-const latestArticles = await getLatestArticles(6);
-const testimonials = await getLatestTestimonials(3);
-const latestYTVideos = await getLatestVideos();
 
-export default function Home() {
+export default async function Home() {
+  noStore()
+
+  const consultances = await getConsultancesBasicInfo();
+  const latestArticles = await getLatestArticles(6);
+  const testimonials = await getLatestTestimonials(3);
+  const latestYTVideos = await getLatestVideos();
+  
   return (
     <main>
       <section className="max-w-screen-xl gap-12 px-6 flex flex-col md:flex-row items-center justify-between w-full mx-auto py-6 md:py-20">

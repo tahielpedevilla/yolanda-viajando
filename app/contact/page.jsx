@@ -1,4 +1,3 @@
-import Link from "next/link"
 import ContactPlane from "../components/contactPlane"
 import { FacebookIcon, InstagramIcon, WhatsAppIcon, YouYubeIcon } from "../components/icons"
 import Passport from "../components/passport"

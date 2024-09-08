@@ -40,7 +40,6 @@ export async function getLatestTestimonials(limit) {
 		limit,
 	})
 
-	//
 	return items
 }
 

@@ -2,12 +2,13 @@ import Image from "next/image"
 import { documentToReactComponents } from "@contentful/rich-text-react-renderer"
 import { getBlogArticle, getLatestArticles } from "../../services/contentful"
 import BlogCard from "@/app/components/blogCard"
-
-const latestArticles = await getLatestArticles(3)
+import { unstable_noStore as noStore } from 'next/cache';
 
 export default async function BlogArticle({ params: { blogId } }) {
+	noStore()
+	
+	const latestArticles = await getLatestArticles(3)
 	const blogArticle = await getBlogArticle(blogId)
-	console.log(blogArticle.fields.content.content.map((el) => el.content))
 
 	return (
 		<main>
