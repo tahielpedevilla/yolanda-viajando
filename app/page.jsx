@@ -101,7 +101,7 @@ export default function Home() {
           ))}
         </div>
       </section>
-      <section className="bg-[#1E0E62] hidden">
+      <section className="bg-[#1E0E62]">
         <div className="max-w-screen-xl overflow-hidden px-6 flex flex-col w-full mx-auto py-6 md:py-20 items-center">
           <h2 className="font-recoleta text-2xl leading-normal text-center lg:text-[40px] text-[#ffffff]">
             ¿Qué dicen de mis asesorías?
