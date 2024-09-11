@@ -19,7 +19,7 @@ export default async function BlogArticle({ params: { blogId } }) {
 							{blogArticle.fields.title}
 						</h1>
 						<div className="w-full md:justify-center mt-6 flex items-center gap-4">
-							{blogArticle.fields.tags.map((tag) => (
+							{blogArticle.fields.tags?.map((tag) => (
 								<div
 									key={tag}
 									className="rounded-full py-2 px-4 text-[#482BE7] font-medium bg-[#F5F3FF] text-sm"
@@ -28,14 +28,14 @@ export default async function BlogArticle({ params: { blogId } }) {
 								</div>
 							))}
 						</div>
-						<div className="w-full h-80 lg:h-[500px] relative rounded-[20px] mt-16 overflow-hidden">
+						{blogArticle.fields.banner && <div className="w-full h-80 lg:h-[500px] relative rounded-[20px] mt-16 overflow-hidden">
 							<Image
 								src={`https:${blogArticle.fields.banner.fields.file.url}`}
 								alt={blogArticle.fields.title}
 								className="object-cover"
 								fill
 							/>
-						</div>
+						</div>}
 					</div>
 				</div>
 			</section>
