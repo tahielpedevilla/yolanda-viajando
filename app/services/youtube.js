@@ -6,7 +6,7 @@ export async function getLatestVideos() {
     const channelId = process.env.YOUTUBE_CHANNEL_ID;
 
     const response = await fetch(
-      `https://youtube.googleapis.com/youtube/v3/search?part=snippet&&maxResults=25&type=video&order=date&key=${apiKey}&channelId=${channelId}`
+      `https://youtube.googleapis.com/youtube/v3/search?part=snippet&&maxResults=60&type=video&order=date&key=${apiKey}&channelId=${channelId}`
     );
 
     const json = await response.json();
@@ -21,6 +21,8 @@ export async function getLatestVideos() {
       if (!isShort) {
         filtered.push(items[i]);
       }
+
+      console.log({isShort});
     }
 
     return filtered;
