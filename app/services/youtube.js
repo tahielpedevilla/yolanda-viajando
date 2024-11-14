@@ -21,8 +21,6 @@ export async function getLatestVideos() {
       if (!isShort) {
         filtered.push(items[i]);
       }
-
-      console.log({isShort});
     }
 
     return filtered;
