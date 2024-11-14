@@ -13,16 +13,14 @@ export async function getLatestVideos() {
 
     const { items } = json;
 
-    const filtered = [];
+    const results = await Promise.all(
+      items.map(async (item) => {
+        const isShort = await is_short(item.id.videoId);
+        return isShort ? null : item;
+      })
+    );
 
-    for (let i = 0; filtered.length < 3; i++) {
-      const isShort = await is_short(items[i].id.videoId);
-
-      if (!isShort) {
-        filtered.push(items[i]);
-      }
-    }
-
+    const filtered = results.filter(item => item !== null).slice(0, 3);
     return filtered;
   } catch (err) {
     console.error(err);
