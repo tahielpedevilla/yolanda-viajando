@@ -104,55 +104,57 @@ export default async function Home() {
 					))}
 				</div>
 			</section>
-			<section className="bg-[#1E0E62]">
-				<div className="max-w-screen-xl overflow-hidden px-6 flex flex-col w-full mx-auto py-6 md:py-20 items-center">
-					<h2 className="font-recoleta text-2xl leading-normal text-center lg:text-[40px] text-[#ffffff]">
-						¿Qué dicen de mis asesorías?
-					</h2>
-					<svg
-						className="sm:hidden"
-						width="158"
-						height="13"
-						viewBox="0 0 158 13"
-						fill="none"
-						xmlns="http://www.w3.org/2000/svg"
-					>
-						<path
-							fillRule="evenodd"
-							clipRule="evenodd"
-							d="M156.36 5.72028C125.301 1.17736 93.8406 4.45064 62.7683 4.03108C42.2216 3.74657 21.66 2.60898 1.12998 2.44146C0.514484 2.43806 0.0218848 3.30554 0.0302417 4.38668C0.03897 5.46781 0.545493 6.34578 1.16062 6.34919C21.6884 6.51674 42.2477 7.65437 62.7922 7.93891C93.8088 8.35934 125.21 5.08046 156.213 9.61775C156.827 9.70584 157.357 8.90943 157.4 7.834C157.439 6.75864 156.971 5.81495 156.36 5.72028Z"
-							fill="#F4A952"
-						/>
-					</svg>
-					<svg
-						className="hidden sm:block sm:w-[280px] lg:w-fit"
-						xmlns="http://www.w3.org/2000/svg"
-						width="412"
-						height="7"
-						viewBox="0 0 412 7"
-						fill="none"
-					>
-						<path
-							fillRule="evenodd"
-							clipRule="evenodd"
-							d="M409.149 1.74648C328.004 -2.0133 245.61 2.05637 164.325 2.42193C110.575 2.65659 56.8084 2.03819 3.09942 2.38946C1.48916 2.40161 0.178441 3.28188 0.172982 4.36324C0.168495 5.44458 1.47153 6.31009 3.08082 6.29796C56.784 5.94678 110.545 6.56527 164.289 6.3307C245.428 5.96742 327.666 1.89366 408.665 5.64921C410.271 5.7218 411.678 4.91167 411.817 3.83475C411.946 2.75797 410.745 1.82574 409.149 1.74648Z"
-							fill="#F4A952"
-						/>
-					</svg>
-					<div className="mt-12 hidden md:grid grid-cols-2 lg:grid-cols-3 gap-6">
-						{testimonials.map((testimonial) => (
-							<TestimonialCard
-								key={testimonial.sys.id}
-								author={testimonial.fields.author}
-								testimonial={testimonial.fields.testimonial}
-								country={testimonial.fields.country}
+			{testimonials.length && (
+				<section className="bg-[#1E0E62]">
+					<div className="max-w-screen-xl overflow-hidden px-6 flex flex-col w-full mx-auto py-6 md:py-20 items-center">
+						<h2 className="font-recoleta text-2xl leading-normal text-center lg:text-[40px] text-[#ffffff]">
+							¿Qué dicen de mis asesorías?
+						</h2>
+						<svg
+							className="sm:hidden"
+							width="158"
+							height="13"
+							viewBox="0 0 158 13"
+							fill="none"
+							xmlns="http://www.w3.org/2000/svg"
+						>
+							<path
+								fillRule="evenodd"
+								clipRule="evenodd"
+								d="M156.36 5.72028C125.301 1.17736 93.8406 4.45064 62.7683 4.03108C42.2216 3.74657 21.66 2.60898 1.12998 2.44146C0.514484 2.43806 0.0218848 3.30554 0.0302417 4.38668C0.03897 5.46781 0.545493 6.34578 1.16062 6.34919C21.6884 6.51674 42.2477 7.65437 62.7922 7.93891C93.8088 8.35934 125.21 5.08046 156.213 9.61775C156.827 9.70584 157.357 8.90943 157.4 7.834C157.439 6.75864 156.971 5.81495 156.36 5.72028Z"
+								fill="#F4A952"
 							/>
-						))}
+						</svg>
+						<svg
+							className="hidden sm:block sm:w-[280px] lg:w-fit"
+							xmlns="http://www.w3.org/2000/svg"
+							width="412"
+							height="7"
+							viewBox="0 0 412 7"
+							fill="none"
+						>
+							<path
+								fillRule="evenodd"
+								clipRule="evenodd"
+								d="M409.149 1.74648C328.004 -2.0133 245.61 2.05637 164.325 2.42193C110.575 2.65659 56.8084 2.03819 3.09942 2.38946C1.48916 2.40161 0.178441 3.28188 0.172982 4.36324C0.168495 5.44458 1.47153 6.31009 3.08082 6.29796C56.784 5.94678 110.545 6.56527 164.289 6.3307C245.428 5.96742 327.666 1.89366 408.665 5.64921C410.271 5.7218 411.678 4.91167 411.817 3.83475C411.946 2.75797 410.745 1.82574 409.149 1.74648Z"
+								fill="#F4A952"
+							/>
+						</svg>
+						<div className="mt-12 hidden md:grid grid-cols-2 lg:grid-cols-3 gap-6">
+							{testimonials.map((testimonial) => (
+								<TestimonialCard
+									key={testimonial.sys.id}
+									author={testimonial.fields.author}
+									testimonial={testimonial.fields.testimonial}
+									country={testimonial.fields.country}
+								/>
+							))}
+						</div>
+						<MoreTestimonials />
+						<TestimonialSwiper testimonials={testimonials} />
 					</div>
-					<MoreTestimonials />
-					<TestimonialSwiper testimonials={testimonials} />
-				</div>
-			</section>
+				</section>
+			)}
 			{latestYTVideos.length && (
 				<section className="max-w-screen-xl px-6 flex flex-col justify-center w-full mx-auto py-6 md:py-20">
 					<h2 className="font-recoleta text-2xl text-center lg:text-[40px] text-[#1E0E62]">
