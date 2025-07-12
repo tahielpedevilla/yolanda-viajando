@@ -1,8 +1,10 @@
 import Image from "next/image"
 import Planes from "../components/planes"
 import CustomLink from "../components/customLink"
+import { unstable_noStore as noStore } from 'next/cache';
 
 export default function Asesorias() {
+	noStore()
 	return (
 		<main>
 			<section className="bg-[#1E0E62] py-6 md:py-20">

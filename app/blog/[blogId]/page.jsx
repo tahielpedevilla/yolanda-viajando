@@ -10,7 +10,6 @@ export default async function BlogArticle({ params: { blogId } }) {
 	const latestArticles = await getLatestArticles(3)
 	const blogArticle = await getBlogArticle(blogId)
  
-	// to update repository
 	return (
 		<main>
 			<section className="max-w-screen-xl gap-12 px-6 w-full mx-auto pt-6 pb-8 md:pt-20 md:pb-16">
